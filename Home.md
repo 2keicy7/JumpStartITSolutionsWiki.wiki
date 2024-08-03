@@ -4,8 +4,8 @@ Please follow these steps in the given order before using the program. This will
 
 ## Accounting System
 ### Reference Table
-- Chart of Accounts
-- Civil Status Library
+- [Chart of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Chart-of-Accounts)
+- [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library)
 - Educational Attainment Library
 - Employee Type Library
 - Function Library
