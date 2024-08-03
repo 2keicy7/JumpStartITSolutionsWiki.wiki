@@ -6,7 +6,7 @@ Reference Table -> Chart of Accounts
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_002.png)
 
-## Add New Account
+## Add New Account Title
 - Click New button
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_003.png)
@@ -23,7 +23,7 @@ Reference Table -> Chart of Accounts
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_004.png)
 
-## Edit an Account
+## Edit an Account Title
 - Select an account you want to edit.
 - Click Details button.
 
@@ -35,13 +35,13 @@ Reference Table -> Chart of Accounts
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_006.png)
 
-## Delete an Account
+## Delete an Account Title
 - Select an account you want to delete.
 - Click Delete button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_007.png)
 
-## Search an Account
+## Search an Account Title
 - Search Field - type your account you want to search.
 - Sort (Values : Code or Name)
   - Code - This will show the chart of accounts organized by their account codes.
