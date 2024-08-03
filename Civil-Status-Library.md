@@ -1,4 +1,4 @@
-# Chart of Accounts
+# Civil Status Library
 The Chart of Accounts form provides a comprehensive list of all financial accounts used by an organization. It allows users to view, manage, and organize accounts by category, such as assets, liabilities, equity, revenues, and expenses. Each account entry includes details such as account number, account name, and account type, ensuring accurate tracking and reporting of financial transactions.
 
 ## How to access the form
