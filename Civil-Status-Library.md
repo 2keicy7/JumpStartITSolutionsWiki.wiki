@@ -6,47 +6,40 @@ Reference Table -> Civil Status Library
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_1.png)
 
-## Add New Account
+## Add New Civil Status
 - Click New button
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_2.png)
 
-- Select the right details for the account.
-- With SL? (Values:  Yes or No).
-  - Select **Yes** if the account needs to include the name of a person, company, or any other entity.
-  - Select **No** if the account does not need to include the name of a person, company, or any other entity.
-- Sign (Values : + (Positive) or - (Negative)).
-  - Indicates how the account is represented in the financial statement report.
-  - \+ (Positive) means that the account's amount will be **included** in the total amount.
-  - \- (Negative) means that the account's amount will be **subtracted** from the total amount.
+- Input your desired civil status.
 - Click Save when you're done.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_004.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_3.png)
 
-## Edit an Account
-- Select an account you want to edit.
+## Edit a Civil Status
+- Select a civil status you want to edit.
 - Click Details button.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_005.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_4.png)
 
 - Click Edit button.
-- Edit any details you want to change.
+- Edit the status.
 - Click Save.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_006.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_5.png)
 
-## Delete an Account
-- Select an account you want to delete.
+## Delete a Civil Status
+- Select a civil status you want to delete.
 - Click Delete button.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_007.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_6.png)
 
-## Search an Account
-- Search Field - type your account you want to search.
+## Search a Civil Status
+- Search Field - type the civil status you want to search.
 - Sort (Values : Code or Name)
-  - Code - This will show the chart of accounts organized by their account codes.
-  - Name - This will show the chart of accounts organized by their account names.
+  - Code - This will show the civil status organized by their codes.
+  - Name - This will show the civil status organized by their names.
 - Show - this would limit the number of rows being shown.
-- Previous and Next Button - These buttons help you navigate through the list of accounts shown.
+- Previous and Next Button - These buttons help you navigate through the list of data shown.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_008.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_7.png)
