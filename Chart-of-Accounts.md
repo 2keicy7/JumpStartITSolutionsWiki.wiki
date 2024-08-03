@@ -47,6 +47,6 @@ Reference Table -> Chart of Accounts
   - Code - This will show the chart of accounts organized by their account codes.
   - Name - This will show the chart of accounts organized by their account names.
 - Show - this would limit the number of rows being shown.
-- Previous and Next Button - These buttons help you navigate through the list of accounts shown.
+- Previous and Next Button - These buttons help you navigate through the list of data shown.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_008.png)
