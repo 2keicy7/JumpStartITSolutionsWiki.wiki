@@ -2,14 +2,14 @@
 The Civil Status Library form is used to record and manage the civil status of individuals. It allows users to define and customize status options.
 
 ## How to access the form
-Reference Table -> Chart of Accounts
+Reference Table -> Civil Status Library
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_002.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_1.png)
 
 ## Add New Account
 - Click New button
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_003.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_2.png)
 
 - Select the right details for the account.
 - With SL? (Values:  Yes or No).
