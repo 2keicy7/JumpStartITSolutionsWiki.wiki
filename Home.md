@@ -1,0 +1,48 @@
+# Welcome to the JumpStart IT Solutions Wiki!
+
+Please follow these steps in the given order before using the program. This will ensure that all necessary data is properly encoded and will help ensure a smooth experience with the program.
+
+## Accounting System
+### Reference Table
+- Chart of Accounts
+- Civil Status Library
+- Educational Attainment Library
+- Employee Type Library
+- Function Library
+- Gender Library
+- Occupation Library
+- Office Library
+- Payee Library
+- Position Library
+- Relationship Library
+- Religion Library
+- Supplier Library
+- Customer Library
+
+### System Administration
+- **Options**
+    - Cash Voucher
+    - Decimal Places
+    - Forwarded Balance
+    - Function & Inventory (for Function with POS)
+    - Interest Expense
+    - Passbook
+        - Deposit & Withdraw
+    - Receipt Header
+    - Signatories
+        - Voucher Signatories
+    - Special Accounts
+    - Statement of Accounts
+
+## Point of Sale System
+### Reference Table
+- Category Library
+- Unit Library
+- Price Name (e.g. Retail, Wholesale)
+- Item Library
+
+**System Administration**
+- Options
+    - Default Accounts
+    - Receipt Options
+    - Credit Limit
