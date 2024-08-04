@@ -8,7 +8,7 @@ Please follow these steps in the given order before using the program. This will
 - [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library)
 - [Educational Attainment Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Educational-Attainment-Library)
 - [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Employee-Type-Library)
-- Function Library
+- [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library)
 - Gender Library
 - Occupation Library
 - Office Library
