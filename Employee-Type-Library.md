@@ -35,10 +35,10 @@ Reference Table -> Employee Type Library
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Employee%20Type/Screenshot_6.png)
 
 ## Search an Employee Type
-- Search Field - type the educational attainment level you want to search.
+- Search Field - type the employee type you want to search.
 - Sort (Values : Code or Name)
-  - Code - This will show the educational attainment levels organized by their codes.
-  - Name - This will show the educational attainment levels organized by their names.
+  - Code - This will show the employee type organized by their codes.
+  - Name - This will show the employee type organized by their names.
 - Show - this would limit the number of rows being shown.
 - Previous and Next Button - These buttons help you navigate through the list of data shown.
 
