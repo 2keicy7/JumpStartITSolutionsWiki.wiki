@@ -1,5 +1,5 @@
 # Gender Library
-The Gender Library form is used to record and manage the different gender categories. It allows users to define and customize gender options.
+The Gender Library form is used to record and manage different types of gender. It allows users to define and customize gender options.
 
 ## How to access the form
 Reference Table -> Gender Library
