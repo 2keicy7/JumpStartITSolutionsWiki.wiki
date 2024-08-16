@@ -11,7 +11,7 @@ Reference Table -> Payee Library
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Payee%20Library/Screenshot_2.png)
 
-- Input your desired payee name.
+- Input your desired payee name and address.
 - Click Save when you're done.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Payee%20Library/Screenshot_3.png)
@@ -23,7 +23,7 @@ Reference Table -> Payee Library
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Payee%20Library/Screenshot_4.png)
 
 - Click Edit button.
-- Edit the payee name.
+- Edit the payee name or address.
 - Click Save.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Payee%20Library/Screenshot_5.png)
