@@ -4,35 +4,35 @@ The Occupation Library form is used to record and manage different types of occu
 ## How to access the form
 Reference Table -> Occupation Library
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Gender%20Library/Screenshot_1.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Occupation%20Library/Screenshot_1.png)
 
 ## Add New Occupation
 - Click New button
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Gender%20Library/Screenshot_2.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Occupation%20Library/Screenshot_2.png)
 
 - Input your desired occupation.
 - Click Save when you're done.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Gender%20Library/Screenshot_3.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Occupation%20Library/Screenshot_3.png)
 
 ## Edit an Occupation
 - Select an occupation you want to edit.
 - Click Details button.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Gender%20Library/Screenshot_4.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Occupation%20Library/Screenshot_4.png)
 
 - Click Edit button.
 - Edit the occupation name.
 - Click Save.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Gender%20Library/Screenshot_5.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Occupation%20Library/Screenshot_5.png)
 
 ## Delete an Occupation
 - Select an occupation you want to delete.
 - Click Delete button.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Gender%20Library/Screenshot_6.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Occupation%20Library/Screenshot_6.png)
 
 ## Search an Occupation
 - Search Field - type the occupation you want to search.
@@ -42,4 +42,4 @@ Reference Table -> Occupation Library
 - Show - this would limit the number of rows being shown.
 - Previous and Next Button - These buttons help you navigate through the list of data shown.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Gender%20Library/Screenshot_7.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Occupation%20Library/Screenshot_7.png)
