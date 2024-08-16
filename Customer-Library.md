@@ -4,7 +4,7 @@ The Customer Library form is used to record and manage various customer. It allo
 ## How to access the form
 Reference Table -> Customer Library
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_1.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Customer%20Library/Screenshot_1.png)
 
 ## Add New Customer
 - Click New button
