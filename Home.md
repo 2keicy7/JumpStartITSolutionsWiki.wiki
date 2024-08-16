@@ -11,7 +11,7 @@ Please follow these steps in the given order before using the program. This will
 - [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library)
 - [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gender-Library)
 - [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library)
-- Office Library
+- [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library)
 - Payee Library
 - Position Library
 - Relationship Library
