@@ -10,7 +10,7 @@ Please follow these steps in the given order before using the program. This will
 - [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Employee-Type-Library)
 - [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library)
 - [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gender-Library)
-- Occupation Library
+- [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library)
 - Office Library
 - Payee Library
 - Position Library
