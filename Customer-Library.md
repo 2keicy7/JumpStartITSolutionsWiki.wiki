@@ -1,12 +1,12 @@
-# Supplier Library
-The Supplier Library form is used to record and manage various suppliers. It allows users to define and customize supplier options.
+# Customer Library
+The Customer Library form is used to record and manage various customer. It allows users to define and customize customer options.
 
 ## How to access the form
-Reference Table -> Supplier Library
+Reference Table -> Customer Library
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_1.png)
 
-## Add New Supplier
+## Add New Customer
 - Click New button
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_2.png)
@@ -19,25 +19,25 @@ Reference Table -> Supplier Library
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_3.png)
 
-## Edit a Supplier
-- Select a supplier you want to edit.
+## Edit a Customer
+- Select a customer you want to edit.
 - Click Details button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_4.png)
 
 - Click Edit button.
-- Update any of the supplier details as needed. Feel free to edit the fields you want to change and leave others as they are.
+- Update any of the customer details as needed. Feel free to edit the fields you want to change and leave others as they are.
 - Click Save.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_5.png)
 
-## Delete a Supplier
-- Select a supplier you want to delete.
+## Delete a Customer
+- Select a customer you want to delete.
 - Click Delete button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_6.png)
 
-## Search a Supplier
+## Search a Customer
 - Search Field - type the supplier you want to search.
 - Sort (Values : Code or Name)
   - Code - This will show the supplier organized by their codes.
