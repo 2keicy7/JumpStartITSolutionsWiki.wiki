@@ -16,7 +16,7 @@ Please follow these steps in the given order before using the program. This will
 - [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library)
 - [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library)
 - [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library)
-- Supplier Library
+- [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library)
 - Customer Library
 
 ### System Administration
