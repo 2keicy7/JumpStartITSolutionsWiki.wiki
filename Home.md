@@ -14,7 +14,7 @@ Please follow these steps in the given order before using the program. This will
 - [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library)
 - [Payee Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Payee-Library)
 - [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library)
-- Relationship Library
+- [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library)
 - Religion Library
 - Supplier Library
 - Customer Library
