@@ -12,7 +12,7 @@ Please follow these steps in the given order before using the program. This will
 - [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gender-Library)
 - [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library)
 - [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library)
-- Payee Library
+- [Payee Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Payee-Library)
 - Position Library
 - Relationship Library
 - Religion Library
