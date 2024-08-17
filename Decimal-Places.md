@@ -11,7 +11,7 @@ System Administration -> Options
 - Select the desired decimal places by click the up and down navigation button.
 - Click OK.
 
-> [!WARNING]
+> [!CAUTION]
 > Changing the number of decimal places can significantly impact the rounding of numbers and the balancing of accounts. Please ensure the decimal settings are correctly configured to avoid discrepancies in financial calculations and reports.
 
 
