@@ -1,5 +1,5 @@
 # Forwarded Balance
-This setting is used to setup which account to use when you forward the ending balance.
+This setting is used to set up the balancing account for forwarding ending balances. You should configure this form to use an appropriate account for balancing purposes when closing out accounts and carrying forward balances. The choice of account will ensure that the ending balances are accurately managed for the next financial period. Please select a suitable account based on your knowledge and accounting practices.
 
 ## How to access the form
 System Administration -> Options
