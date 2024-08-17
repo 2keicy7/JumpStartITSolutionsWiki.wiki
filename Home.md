@@ -21,7 +21,7 @@ Please follow these steps in the given order before using the program. This will
 
 ### System Administration
 - **Options**
-    - Cash Voucher
+    - Checking Account
     - Decimal Places
     - Forwarded Balance
     - Function & Inventory (for Function with POS)
