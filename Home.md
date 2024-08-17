@@ -27,7 +27,7 @@ Please follow these steps in the given order before using the program. This will
     - [Function & Inventory](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Functions-and-Inventory) (for Function with POS)
     - [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Interest-Expense)
     - [Passbook](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook)
-        - [Deposit & Withdraw](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook)
+        - [Deposit & Withdraw](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook#deposit-and-withdrawal-default-accounts)
     - [Receipt Header](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Receipt-Header)
     - [Signatories](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories)
         - [Signatories Designation](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories)
