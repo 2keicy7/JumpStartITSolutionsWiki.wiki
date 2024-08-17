@@ -30,7 +30,7 @@ Please follow these steps in the given order before using the program. This will
         - [Deposit & Withdraw](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook#deposit-and-withdrawal-default-accounts)
     - [Receipt Header](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Receipt-Header)
     - [Signatories](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories)
-        - [Signatories Designation](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories)
+        - [Signatories Designation](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories#add-voucher-signatories-designation)
     - [Special Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Special-Accounts)
     - [Statement of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Statement-of-Accounts)
 
