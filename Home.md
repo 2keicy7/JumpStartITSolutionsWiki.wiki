@@ -43,7 +43,7 @@ Please follow these steps in the given order before using the program. This will
 - [Item Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Item-Library)
 
 **System Administration**
-- Options
+- **Options**
     - Default Accounts
     - Receipt Options
     - Credit Limit
