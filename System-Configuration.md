@@ -39,12 +39,12 @@ Please follow these steps in the given order before using the program. This will
 
 ## Point of Sale System
 ### Reference Table
-- [Category Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Category-Library)
-- [Unit Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Unit-Library)
-- [Price Name Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Price-Name-Library)
+- 📂 [Category Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Category-Library)
+- 📏 [Unit Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Unit-Library)
+- 🏷️ [Price Name Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Price-Name-Library)
 
 **System Administration**
 - **Options**
-    - [Default Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Default-Account)
-    - [Receipt Options](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Receipt-Options)
-    - [Credit Limit](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Credit-Limit)
+    - ⚙️ [Default Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Default-Account)
+    - 🧾 [Receipt Options](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Receipt-Options)
+    - 💳 [Credit Limit](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Credit-Limit)
