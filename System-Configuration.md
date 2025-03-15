@@ -4,20 +4,20 @@ Please follow these steps in the given order before using the program. This will
 
 ## Accounting System
 ### Reference Table
-- [Chart of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Chart-of-Accounts)
-- [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library)
-- [Educational Attainment Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Educational-Attainment-Library)
-- [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Employee-Type-Library)
-- [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library)
-- [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gender-Library)
-- [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library)
-- [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library)
-- [Payee Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Payee-Library)
-- [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library)
-- [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library)
-- [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library)
-- [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library)
-- [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library)
+- 📊 [Chart of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Chart-of-Accounts)
+- 💒 [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library)
+- 🎓 [Educational Attainment Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Educational-Attainment-Library)
+- 🏢 [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Employee-Type-Library)
+- 🏭 [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library)
+- 🚻 [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gender-Library)
+- 💼 [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library)
+- 🏬 [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library)
+- 💰 [Payee Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Payee-Library)
+- 👔 [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library)
+- 🤝 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library)
+- ⛪ [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library)
+- 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library)
+- 🛍️ [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library)
 
 ### System Administration
 - **Options**
