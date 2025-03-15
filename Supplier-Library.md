@@ -14,10 +14,10 @@ Reference Table -> Supplier Library
 - Please complete the fields with the information you know. The supplier's name and contact person's position are required, while other fields can be left blank if unknown; they will be automatically filled upon saving.
 - Click Save when you're done.
 
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_3.png)
+
 > [!TIP]
 > If contact person's position is not on the list, click new button to add one.
-
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_3.png)
 
 ## Edit a Supplier
 - Select a supplier you want to edit.
