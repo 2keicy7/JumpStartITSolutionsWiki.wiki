@@ -36,3 +36,8 @@ The **POS System** facilitates fast and efficient sales processing while maintai
 * ✔ **Integration with Accounting System** – Automatically sync sales and financial records.
 
 📖 Read more about the POS System
+
+### Next Steps
+* 🔹 Installation & Setup Guide
+* 🔹 User Guide for Accounting System
+* 🔹 User Guide for POS System
