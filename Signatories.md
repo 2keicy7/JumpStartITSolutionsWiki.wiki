@@ -25,7 +25,7 @@ System Administration -> Options
 > [!TIP]
 > If you can't find Signatories settings, you can click the plus (+) sign beside Signatories Setup.
 
-## Add Voucher Signatories Designation
+## Add Designation
 - Click Designation.
 - Input your desired designation (Chairman, Treasurer, Cashier, etc.).
 - Click Add Button.
@@ -33,7 +33,7 @@ System Administration -> Options
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_11.png)
 
-## Remove Voucher Signatories Designation
+## Remove Designation
 - Click Signatories Designation.
 - Select your desired designation (Chairman, Treasurer, Cashier, etc.).
 - Click Delete Button.
