@@ -40,7 +40,6 @@ Please follow these steps in the given order before using the program. This will
 - [Category Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Category-Library)
 - [Unit Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Unit-Library)
 - [Price Name Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Price-Name-Library) (e.g. Retail, Wholesale)
-- [Item Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Item-Library)
 
 **System Administration**
 - **Options**
