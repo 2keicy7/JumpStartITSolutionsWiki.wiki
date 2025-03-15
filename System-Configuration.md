@@ -48,3 +48,7 @@ Please follow these steps in the given order before using the program. This will
     - ⚙️ [Default Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Default-Account)
     - 🧾 [Receipt Options](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Receipt-Options)
     - 💳 [Credit Limit](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Credit-Limit)
+
+## Next Step
+* 📖 Read more about the **Accounting System**
+* 📖 Read more about the **POS System**
