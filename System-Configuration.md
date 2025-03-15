@@ -50,5 +50,5 @@ Please follow these steps in the given order before using the program. This will
     - 💳 [Credit Limit](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Credit-Limit)
 
 ## Next Step
-* 📖 Read more about the **Accounting System**
+* 📖 Read more about the [**Accounting System**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Accounting-System-User-Guide)
 * 📖 Read more about the **POS System**
