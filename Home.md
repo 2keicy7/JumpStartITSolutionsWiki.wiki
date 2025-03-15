@@ -44,6 +44,6 @@ Please follow these steps in the given order before using the program. This will
 
 **System Administration**
 - **Options**
-    - Default Accounts
+    - [Default Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Default-Account)
     - Receipt Options
     - Credit Limit
