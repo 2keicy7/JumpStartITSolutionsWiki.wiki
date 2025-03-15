@@ -102,8 +102,7 @@ Reference Table -> Customer Library
 
 > [!TIP]
 > There is a checkbox labeled **"All"** that, when checked, includes all options (e.g., all genders) in the search results. If you uncheck this box, you'll have the flexibility to select specific values from a dropdown menu (such as filtering by male or female gender), enabling more targeted searches. This functionality applies to other filter options as well.
-
-> [!TIP]
+>
 > If you check the checkbox labeled **"In Excel"**, this will generate a customer list in excel format.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Customer%20Library/Screenshot_13.png)
