@@ -53,7 +53,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 💰 [Payee Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Payee-Library) – Approved payees
 - 👔 [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library) – Employee job roles
 - 🤝 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library) – Define family ties
-- ⛪ [Religion Library](Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library) – Religious affiliations
+- ⛪ [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library) – Religious affiliations
 - 📑 [Report Header Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#report-header-library) – Custom report branding
 - 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library) – Business suppliers
 
