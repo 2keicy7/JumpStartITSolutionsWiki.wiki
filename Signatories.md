@@ -22,17 +22,14 @@ System Administration -> Options
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_10.png)
 
+> [!TIP]
+> If you can't find Signatories settings, you can click the plus (+) sign beside Signatories Setup.
+
 ## Add Voucher Signatories Designation
-- Click Signatories Designation.
+- Click Designation.
 - Input your desired designation (Chairman, Treasurer, Cashier, etc.).
 - Click Add Button.
 - Click OK when you're done.
-
-> [!TIP]
-> If you can't find Signatories Designation settings, you can click the plus (+) sign beside Signatories setting.
-
-> [!TIP]
-> You can assign default designation on Prepared by, Checked by, Verified by and Approved by.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_11.png)
 
@@ -42,7 +39,20 @@ System Administration -> Options
 - Click Delete Button.
 - Click OK when you're done.
 
-> [!TIP]
-> If you can't find Signatories Designation settings, you can click the plus (+) sign beside Signatories setting.
-
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_11.png)
+
+> [!TIP]
+> If you can't find Designation settings, you can click the plus (+) sign beside Signatories Setup.
+
+## Default Signatories
+- Click Default Signatories.
+- Click on the dropdown list under each role **(Prepared by, Checked by, Verified by, Approved by).**
+- Select a name from the dropdown list.
+- Choose the appropriate designation for each signatory.
+- After selecting all signatories, click OK to save the changes.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_14.png)
+
+> [!TIP]
+> If the names and designations you entered under the **Signatories** and **Designation** sections do not appear in the **Default Signatories**, click OK to save the changes, then reopen the Options form.
+
