@@ -21,21 +21,21 @@ Please follow these steps in the given order before using the program. This will
 
 ### System Administration
 - ⚙️ **Options**
-    - 🏦 [Checking Account](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Checking-Account)
-    - 🔢 [Decimal Places](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Decimal-Places)
-    - 🔄 [Forwarded Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Forwarded-Balance)
-    - 🏭 [Function & Inventory](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Functions-and-Inventory)
-    - 💰 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Interest-Expense)
-    - 📖 [Passbook](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook)
-        - 💵 [Deposit & Withdraw](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook#deposit-and-withdrawal-default-accounts)
-    - 🏧 [Post Cash Transaction](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Post-Cash-Transaction)
-    - 🧾 [Receipt Header](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Receipt-Header)
-    - ✍️ [Signatories](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories)
-        - ✍️ [Signatories](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories#add-signatories)
-        - 📝 [Designation](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories#add-designation)
-        - ⚙️ [Default Signatories](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories#default-signatories)
-    - ⭐ [Special Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Special-Accounts)
-    - 📑 [Statement of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Statement-of-Accounts)
+    🏦 [Checking Account](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Checking-Account)
+    🔢 [Decimal Places](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Decimal-Places)
+    🔄 [Forwarded Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Forwarded-Balance)
+    🏭 [Function & Inventory](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Functions-and-Inventory)
+    💰 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Interest-Expense)
+    📖 [Passbook](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook)
+        💵 [Deposit & Withdraw](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook#deposit-and-withdrawal-default-accounts)
+    🏧 [Post Cash Transaction](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Post-Cash-Transaction)
+    🧾 [Receipt Header](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Receipt-Header)
+    ✍️ [Signatories](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories)
+        ✍️ [Signatories](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories#add-signatories)
+        📝 [Designation](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories#add-designation)
+        ⚙️ [Default Signatories](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories#default-signatories)
+    ⭐ [Special Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Special-Accounts)
+    📑 [Statement of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Statement-of-Accounts)
 
 ## Point of Sale System
 ### Reference Table
