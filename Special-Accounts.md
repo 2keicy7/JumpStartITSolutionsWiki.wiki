@@ -14,8 +14,7 @@ System Administration -> Options
 
 > [!TIP]
 > If you can't find Assets settings, you can click the plus (+) sign beside Special Account.
-
-> [!TIP]
+>
 > The same steps also applies on other special account title (Liabilities, Equities, Revenue, Expenses).
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_12.png)
@@ -28,8 +27,7 @@ System Administration -> Options
 
 > [!TIP]
 > If you can't find Assets settings, you can click the plus (+) sign beside Special Account.
-
-> [!TIP]
+>
 > The same steps also applies on other special account title (Liabilities, Equities, Revenue, Expenses).
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_12.png)
