@@ -1,1 +1,1 @@
-[Getting Started]
+[Getting Started](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Getting-Started)
