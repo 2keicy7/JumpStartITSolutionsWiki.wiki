@@ -21,20 +21,20 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 
 ### 📊 2. Reports (Financial Analysis & Summaries)
 - 📑 [Accounts Schedule](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#accounts-schedule) – Overview of account balances
-- 🧾 [Acknowledgement Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#acknowledgement-receipt-register) – Track received payments
-- ⏳ [Aging of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#aging-of-accounts) – Monitor overdue balances
-- 📥 [Collection Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#collection-receipt-register) – Log all collections
+- 🧾 [Acknowledgement Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#acknowledgement-receipt-register) – Shows recorded acknowledgment receipts
+- 📆 [Aging of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#aging-of-accounts) – Monitor overdue balances
+- 📥 [Collection Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#collection-receipt-register) – Shows recorded collection receipts
 - 📊 [Collection Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#collection-report) – Summarize cash inflows
-- 🏛️ [CV Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#cv-register) – Record all cash/check transactions
+- 🏛️ [CV Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#cv-register) – Shows recorded disbursements
 - 📈 [Financial Statement](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#financial-statement) – View income, expenses, and financial position
-- 📒 [General Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#general-ledger) – Full history of account transactions
-- 📜 [JV Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#jv-register) – Track all journal vouchers
-- 🏷️ [OR Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#or-register) – Maintain issued official receipts
-- 🛍️ [Purchase Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#purchase-book-register) – Record supplier purchases
-- 🛒 [Sales Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#sales-book-register) – Track business sales
-- 🏷️ [Sales Invoice Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#sales-invoice-register) – Review issued invoices
-- 💰 [Savings Deposit Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-deposit-register) – List of deposits made
-- 💸 [Savings Withdrawal Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-withdrawal-register) – Summary of withdrawn funds
+- 📖 [General Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#general-ledger) – Full history of account transactions
+- 📜 [JV Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#jv-register) – Shows recorded journal vouchers
+- 🏷️ [OR Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#or-register) – Shows recorded official receipts
+- 🛍️ [Purchase Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#purchase-book-register) – Shows recorded purchases
+- 🛒 [Sales Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#sales-book-register) – Shows recorded charge sales transactions
+- 🏷️ [Sales Invoice Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#sales-invoice-register) – Shows recorded sales invoices
+- 🔢 [Savings Deposit Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-deposit-register) – Shows recorded deposit transactions
+- 💸 [Savings Withdrawal Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-withdrawal-register) – Shows recorded withdrawal transactions
 - 📜 [Statement of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#statement-of-accounts) – Customer balance summaries
 - 📂 [Subsidiary Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#subsidiary-ledger) – Detailed breakdown per account
 - ⚖️ [Trial Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#trial-balance) – Verify account balances before reporting
@@ -47,26 +47,26 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🎓 [Educational Attainment Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#educational-attainment-library) – Record education levels
 - 🏢 [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#employee-type-library) – Define employment categories
 - 🏭 [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#function-library) – Business department roles
-- ⚧️ [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#gender-library) – Gender classifications
-- 🏢 [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#occupation-library) – List of job titles
+- 🚹 [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#gender-library) – Gender classifications
+- 👩‍🏫 [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#occupation-library) – List of job titles
 - 🏛️ [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#office-library) – Company branches/departments
 - 💼 [Payee Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#payee-library) – Approved payees
 - 🏷️ [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#position-library) – Employee job roles
-- 👨‍👩‍👧‍👦 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#relationship-library) – Define family ties
-- 🛐 [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#religion-library) – Religious affiliations
+- 🤝 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#relationship-library) – Define family ties
+- 💒 [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#religion-library) – Religious affiliations
 - 📑 [Report Header Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#report-header-library) – Custom report branding
 - 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#supplier-library) – Business suppliers
 
 ### ⚙️ 4. System Administration (User & System Configuration)
-- 🗂️ [Account Master List](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#account-master-list) – Manage all system users
+- 📃 [Account Master List](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#account-master-list) – Manage all system users
 - 🧹 [Clean NONE](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#clean-none) – Remove unnecessary records
 - 🔚 [Ending Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#ending-balance) – Set year-end balances
 - 🔄 [Forward Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#forward-balance) – Carry over previous balances
-- 📋 [Generate Customer List](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#generate-customer-list) – Auto-create customer lists
-- 💲 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#interest-expense) – Track interest charges
+- 🧑‍🤝‍🧑 [Generate Customer List](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#generate-customer-list) – Auto-create customer lists
+- 💸 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#interest-expense) – Track interest charges
 - 🔐 [Manage Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#manage-accounts) – User access control
 - ⚙️ [Options](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#options) – System-wide settings
-- 👤 [User Account Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#user-account-library) – Manage user profiles
+- 💻 [User Account Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#user-account-library) – Manage user profiles
 
 ### 🔹 Final Touches
 This guide will continuously be updated with detailed instructions for each form. Feel free to explore and bookmark this page for quick access!
