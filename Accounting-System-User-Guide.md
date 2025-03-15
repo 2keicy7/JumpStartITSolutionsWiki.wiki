@@ -40,22 +40,22 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - ⚖️ [Trial Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#trial-balance) – Verify account balances before reporting
 
 ### 📚 3. Reference Tables (Data Management)
-- 🏦 [Bank Account Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#bank-account-library) – List of bank accounts
-- 📊 [Chart of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#chart-of-accounts) – Manage account codes
-- 💍 [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#civil-status-library) – Marital status categories
-- 🧑‍🤝‍🧑 [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#customer-library) – List of registered customers
-- 🎓 [Educational Attainment Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#educational-attainment-library) – Record education levels
-- 🏢 [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#employee-type-library) – Define employment categories
-- 🏭 [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#function-library) – Business department roles
-- 🚹 [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#gender-library) – Gender classifications
-- 👩‍🏫 [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#occupation-library) – List of job titles
-- 🏛️ [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#office-library) – Company branches/departments
-- 💼 [Payee Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#payee-library) – Approved payees
-- 🏷️ [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#position-library) – Employee job roles
-- 🤝 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#relationship-library) – Define family ties
-- 💒 [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#religion-library) – Religious affiliations
+- 🏦 Bank Account Library – List of bank accounts
+- 📊 [Chart of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Chart-of-Accounts) – Manage account codes
+- 💒 [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library) – Marital status categories
+- 🧑‍🤝‍🧑 [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library) – List of registered customers
+- 🎓 [Educational Attainment Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Educational-Attainment-Library) – Record education levels
+- 🏢 [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Employee-Type-Library) – Define employment categories
+- 🏭 [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library) – Business department roles
+- 🚻 [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gender-Library) – Gender classifications
+- 💼 [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library) – List of job titles
+- 🏬 [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library) – Company branches/departments
+- 💰 [Payee Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Payee-Library) – Approved payees
+- 👔 [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library) – Employee job roles
+- 🤝 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library) – Define family ties
+- ⛪ [Religion Library](Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library) – Religious affiliations
 - 📑 [Report Header Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#report-header-library) – Custom report branding
-- 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#supplier-library) – Business suppliers
+- 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library) – Business suppliers
 
 ### ⚙️ 4. System Administration (User & System Configuration)
 - 📃 [Account Master List](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#account-master-list) – Manage all system users
