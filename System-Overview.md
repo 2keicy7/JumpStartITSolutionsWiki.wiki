@@ -13,7 +13,7 @@ For example:
 - Inventory levels are updated in real-time to maintain accurate stock records.
 
 >[!NOTE]
->\***Cash and Charge Sales Transactions** require **manual batch posting** by an **authorized user** before they appear in the **Accounting System**. All >other transactions are automatically recorded.
+>\***Cash and Charge Sales Transactions** require **manual batch posting** by an **authorized user** before they appear in the **Accounting System**. All other transactions are automatically recorded.
 
 ## System Components
 ### 📌 Accounting System
