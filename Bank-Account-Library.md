@@ -52,6 +52,9 @@ Allows users to configure check printing settings by adjusting the placement of 
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Bank%20Account%20Library/Screenshot_8.png)
 
+- Adjust each field to align it precisely according to the bank’s check format.
+- Click Save to apply changes.
+
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Bank%20Account%20Library/Screenshot_9.png)
 
 | Field | Description |
@@ -70,3 +73,12 @@ Allows users to configure check printing settings by adjusting the placement of 
 | Size | Font size of the field. |
 | Spacing (Date Field) | Spacing between each number in each field (Month, Date, Year). |
 | Separator (Date Field) | Separator between each field (Month, Date, Year). |
+
+>[!TIP]
+> ### 📌 Check Field Positioning Guide
+> The **top-left corner** of the check layout serves as the **starting point (0,0)**. Each field has Left and Top values that determine its position:
+> - **Left:** Increasing the value moves the field **to the right.**
+> - **Top:** Increasing the value moves the field **downward.**
+> - **Adjustment Tip:** To see noticeable changes, increase the value by at least **100**. Small increments like 1 may not be visible to the human eye.
+>
+> Use these values to align fields precisely according to the bank’s check format.
