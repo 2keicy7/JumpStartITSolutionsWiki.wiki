@@ -31,3 +31,6 @@ System Administration -> Options
 > The same steps also applies on other special account title (Liabilities, Equities, Revenue, Expenses).
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_12.png)
+
+>[!CAUTION]
+Assigning the wrong contra account in the Special Accounts can lead to inaccurate figures in the Financial Statement, affecting balances and reports.
