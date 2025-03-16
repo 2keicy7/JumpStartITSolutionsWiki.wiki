@@ -77,5 +77,5 @@ Reference Table -> Category Library
 > [!TIP]
 Setting a default chart of account in each category will help you list your items in Item's Library faster.
 
-> [!CAUTION]
+> [!WARNING]
 Ensure that you assign the correct chart of accounts, as all items within this category will inherit them when transactions are forwarded to the Accounting System. Incorrect entries may lead to inconsistencies in your records.
