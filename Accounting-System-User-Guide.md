@@ -40,7 +40,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - ⚖️ [Trial Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#trial-balance) – Verify account balances before reporting
 
 ### 📚 3. Reference Tables (Data Management)
-- 🏦 Bank Account Library – List of bank accounts
+- 🏦 [Bank Account Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Bank-Account-Library) – List of bank accounts
 - 📊 [Chart of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Chart-of-Accounts) – Manage account codes
 - 💒 [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library) – Marital status categories
 - 🧑‍🤝‍🧑 [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library) – List of registered customers
