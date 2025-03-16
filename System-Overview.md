@@ -12,9 +12,8 @@ For example:
 - When a **transaction** is processed in the **POS System**, the transaction is automatically recorded in the **Accounting System**\*.
 - Inventory levels are updated in real-time to maintain accurate stock records.
 
-### \*Note
-
-**Cash and Charge Sales Transactions** require **manual batch posting** by an **authorized user** before they appear in the **Accounting System**. All other transactions are automatically recorded.
+>[!NOTE]
+>\***Cash and Charge Sales Transactions** require **manual batch posting** by an **authorized user** before they appear in the **Accounting System**. All >other transactions are automatically recorded.
 
 ## System Components
 ### 📌 Accounting System
