@@ -38,5 +38,4 @@ The **POS System** facilitates fast and efficient sales processing while maintai
 
 ### Next Steps
 * 🔹 Installation & Setup Guide
-* 🔹 User Guide for Accounting System
-* 🔹 User Guide for POS System
+* ⚙️[System Configuration Guide](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/System-Configuration).
