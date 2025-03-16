@@ -41,5 +41,5 @@ The **Cash and Charge** setup in this form acts as the highest-tier default. Whe
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Options/Screenshot_6.png)
 
-> [!CAUTION]
+> [!WARNING]
 Ensure that you assign the correct chart of accounts, as all transactions will inherit them when transactions are forwarded to the Accounting System. Incorrect entries may lead to inconsistencies in your records.
