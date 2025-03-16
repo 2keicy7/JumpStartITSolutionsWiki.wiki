@@ -75,7 +75,7 @@ Reference Table -> Category Library
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Category%20Library/Screenshot_13.png)
 
 > [!TIP]
-Setting a default chart of account in each category will help you list your items in Item's Library faster.
+> Setting a default Chart of Accounts in each category not only ensures accurate account assignment but also speeds up item listing in the **Item Library**. If no suggestion appears, configure the default accounts in the **Options Form** under **Cash and Charge Transactions**.
 
 > [!CAUTION]
 Ensure that you assign the correct chart of accounts, as all items within this category will inherit them when transactions are forwarded to the Accounting System. Incorrect entries may lead to inconsistencies in your records.
