@@ -17,4 +17,4 @@ This section provides an overview of how to add or modify an account entry in va
 | Close (Esc) | Close the form |
 
 > [!IMPORTANT]
-> Users can only enter an amount in either the Debit or Credit field, not both.
+> Users can only enter an amount in either the **Debit** or **Credit** field, **not both**.
