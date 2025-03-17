@@ -8,7 +8,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 
 ## 📌 Table of Contents
 ### 🔹 1. Transactions (Daily Business Operations)
-- 🧾 [Acknowledgement Receipt](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#acknowledgement-receipt) – Record received payments
+- 🧾 [Acknowledgement Receipt](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Acknowledgement-Receipt) – Record received payments
 - 💵 [Cash/Check Voucher](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#cashcheck-voucher) – Manage disbursements
 - 📥 [Collection Receipt](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#collection-receipt) – Record collections
 - 📜 [Journal Voucher](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#journal-voucher) – Adjust and transfer entries
