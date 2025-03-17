@@ -17,7 +17,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 📖 [Sales Book](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Sales-Book) – Keep sales records
 - 🏷️ [Sales Invoice](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Sales-Invoice) – Proof of payment
 - 💰 [Savings Deposit](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Savings-Deposit) – Record deposit transactions
-- 💸 [Savings Withdrawal](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-withdrawal) – Record withdrawal transactions
+- 💸 [Savings Withdrawal](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Savings-Withdrawal) – Record withdrawal transactions
 
 ### 📊 2. Reports (Financial Analysis & Summaries)
 - 📑 [Accounts Schedule](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#accounts-schedule) – Overview of account balances
