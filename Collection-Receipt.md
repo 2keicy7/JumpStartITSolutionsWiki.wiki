@@ -1,5 +1,5 @@
 # Collection Receipt
-The **Collection Receipt** form records payments received from customers or clients.
+The **Collection Receipt** form records payments received from customers or clients, primarily for internal tracking or non-sales collections.
 
 ## How to access the form
 Transactions -> Collection Receipt
