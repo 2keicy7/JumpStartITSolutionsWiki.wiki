@@ -4,17 +4,17 @@ A **Savings Withdrawal** records transactions related to a member’s or custome
 ## How to access the form
 Transactions -> Savings Withdrawal
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Transactions/Savings%20Deposit/Screenshot_1.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Transactions/Savings%20Withdrawal/Screenshot_1.png)
 
 ## Savings Withdrawal Form
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Transactions/Savings%20Deposit/Screenshot_2.png)
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Transactions/Savings%20Withdrawal/Screenshot_2.png)
 
 ## 📜 Step-by-Step Guide
 ### 📝 Creating a New Savings Withdrawal
 - Click **New (F2)** to start a new savings withdrawal.
 - Select the **Date** of the transaction.
-- Enter the **Passbook No.** of the account holder or Search their name in the account field.
+- Enter the **Passbook No.** of the account holder or Search their name in the account holder field.
 - Enter the **Representative's name** if the account owner is not the one withdrawing the funds.
 - Enter the denomination.
 - Click **Save (F5)** to apply the changes.
