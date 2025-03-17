@@ -16,4 +16,4 @@ These systems are linked to ensure that sales transactions from the POS System a
 > [!IMPORTANT]
 > 🚀 **Before You Begin – Complete This First!**  
 > Before using the system, make sure to complete the ⚙️[System Configuration Guide](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/System-Configuration).  
-> This ensures smooth integration between the Accounting and POS Systems.
+> This ensures smooth integration between the **Accounting** and **POS Systems.**
