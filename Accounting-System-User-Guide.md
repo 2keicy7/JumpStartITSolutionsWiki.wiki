@@ -11,7 +11,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🧾 [Acknowledgement Receipt](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Acknowledgement-Receipt) – Record received payments
 - 💵 [Cash/Check Voucher](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Cash-Check-Voucher) – Manage disbursements
 - 📥 [Collection Receipt](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Collection-Receipt) – Record collections
-- 📜 [Journal Voucher](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#journal-voucher) – Adjust and transfer entries
+- 📜 [Journal Voucher](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Journal-Voucher) – Adjust and transfer entries
 - 🧾 [Official Receipt](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#official-receipt) – Proof of Sales
 - 🛒 [Purchase Book](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#purchase-book) – Monitor purchases
 - 📖 [Sales Book](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#sales-book) – Keep sales records
