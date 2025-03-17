@@ -41,5 +41,5 @@ Transactions -> Journal Voucher
 ### 💡 Additional Features & Tips
 - 🔍 **Using Filters** 
   - Users can filter transactions by **Date Range** and sort by **Date** or **Reference No.** to quickly locate transactions.
-  - Users can search for a specific Reference No. by entering the number only (e.g., entering "150" to find "CT-000000150") and pressing **Enter**. The system will automatically match the full reference number based on the entered digits. For a more comprehensive search, click "View All Records" to allow the system to search the entire range.
+  - Users can search for a specific Reference No. by entering the number only (e.g., entering "150" to find "JV-000000150") and pressing **Enter**. The system will automatically match the full reference number based on the entered digits. For a more comprehensive search, click "View All Records" to allow the system to search the entire range.
 - 📂 **Import from Excel:** If applicable, users can load multiple entries in a transaction from an Excel file.
