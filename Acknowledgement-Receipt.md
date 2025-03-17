@@ -17,7 +17,7 @@ Transactions -> Acknowledgement Receipt
 - Select the **Date** of the transaction.
 - Provide an **Explanation** for the transaction (e.g., "Payment for ...").
 - Add **Debit** and **Credit** Entries
-  - Click **[Add/Insert]**(https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Add-or-Edit-Entry) to input a new entry.
+  - Click [**Add/Insert**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Add-or-Edit-Entry) to input a new entry.
   - Select the appropriate **General Account**, **Sub Account**, and **Function** if applicable.
   - Enter the **Debit** or **Credit** amount, ensuring that the total Debit and Credit remain balanced.
   - (Optional) If recording a payment received in the Official Receipt Form, select the Ref. No. of the corresponding **Billing Statement**, **Merchandise**, or **Charge Invoice**. This ensures proper tracking of which statement the payment is applied to and helps monitor outstanding balances.
@@ -28,7 +28,7 @@ Transactions -> Acknowledgement Receipt
 - Click **Edit (F3)** to modify the receipt details.
 - Modify the **Reference Number**, **Date** or **Explanation** as needed.
 - Edit account entries
-  - Click **[Edit]**(https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Add-or-Edit-Entry) to edit the entry.
+  - Click [**Edit**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Add-or-Edit-Entry) to edit the entry.
   - Modify **General Account**, **Sub Account**, or **Function**.
   - Click **Add (F1)** to update the entry.
 - Click Save (F5) to apply the changes.
