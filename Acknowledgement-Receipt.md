@@ -17,7 +17,7 @@ Transactions -> Acknowledgement Receipt
 - Select the **Date** of the transaction.
 - Provide an **Explanation** for the transaction (e.g., "Payment for ...").
 - Click [**Add/Insert**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Add-or-Edit-Entry) to input a new entry.  
-- Click Save (F5) to apply the changes.
+- Click **Save (F5)** to apply the changes.
 
 ### ✏️ Editing an Existing Acknowledgment Receipt
 - Select a transaction from the **Transaction List.**
