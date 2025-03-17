@@ -22,3 +22,6 @@ Transactions -> Purchase Book
   - Users can filter transactions by **Date Range** and sort by **Date** or **Reference No.** to quickly locate transactions.
   - Users can search for a specific Reference No. by entering the number only (e.g., entering "150" to find "OR-000000150") and pressing **Enter**. The system will automatically match the full reference number based on the entered digits. For a more comprehensive search, click "View All Records" to allow the system to search the entire range.
 - 📂 **Import from Excel:** If applicable, users can load multiple entries in a transaction from an Excel file.
+
+>[!NOTE]
+The **Purchase Book** is for record-keeping and reporting purposes only. Modifications to entries must be made in the **Purchases** form in the **POS system**. Only printing is allowed in this form.
