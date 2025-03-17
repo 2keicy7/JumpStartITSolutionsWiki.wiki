@@ -13,6 +13,8 @@ This section provides an overview of how to add or modify an account entry in va
 | Stub No./Month | Additional reference information that users can input as needed. |
 | Debit | The amount to be debited from the selected account. |
 | Credit | The amount to be credited from the selected account. |
+| Add (F1) | Add the entry |
+| Close (Esc) | Close the form |
 
 > [!IMPORTANT]
 > Users can only enter an amount in either the Debit or Credit field, not both.
