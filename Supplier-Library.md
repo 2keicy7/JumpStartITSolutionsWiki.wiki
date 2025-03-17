@@ -17,7 +17,7 @@ Reference Table -> Supplier Library
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Supplier%20Library/Screenshot_3.png)
 
 > [!TIP]
-> If contact person's position is not on the list, click new button to add one.
+> If contact person's [position](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library) is not on the list, click new button.
 
 ## Edit a Supplier
 - Select a supplier you want to edit.
