@@ -24,13 +24,13 @@ Transactions -> Acknowledgement Receipt
 - Click **Edit (F3)** to modify the receipt details.
 - Modify the **Reference Number**, **Date** or **Explanation** as needed.
 - Click [**Edit**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Add-or-Edit-Entry) to edit the entry.  
-- Click Save (F5) to apply the changes.
+- Click **Save (F5)** to apply the changes.
 
 ### ❌ Canceling an Acknowledgment Receipt
 - Select a transaction from the **Transaction List.**
 - Click **Edit (F3)**
 - ✅ Check the **Canceled** box to mark it as void.
-- Click Save (F5) to apply the changes.
+- Click **Save (F5)** to apply the changes.
 
 ### 🖨️ Printing Receipts or Vouchers
 - Select a transaction from the **Transaction List.**
