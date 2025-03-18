@@ -35,7 +35,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🔢 [Savings Deposit Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-deposit-register) – Shows recorded deposit transactions
 - 💸 [Savings Withdrawal Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Savings-Withdrawal-Register) – Shows recorded withdrawal transactions
 - 📜 [Statement of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Statement-of-Accounts-Report) – Customer balance summaries
-- 📂 [Subsidiary Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#subsidiary-ledger) – Detailed breakdown per account
+- 📂 [Subsidiary Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Subsidiary-Ledger) – Detailed breakdown per account
 - ⚖️ [Trial Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#trial-balance) – Verify account balances before reporting
 
 ### 📚 3. Reference Tables (Data Management)
