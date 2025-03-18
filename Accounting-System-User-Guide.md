@@ -29,7 +29,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 📖 [General Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/General-Ledger) – Full history of account transactions
 - 📜 [JV Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Journal-Voucher-Register) – Shows recorded journal vouchers
 - 🏷️ [OR Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Official-Receipt-Register) – Shows recorded official receipts
-- 🛍️ [Purchase Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#purchase-book-register) – Shows recorded purchases
+- 🛍️ [Purchase Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Purchase-Book-Register) – Shows recorded purchases
 - 🛒 [Sales Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#sales-book-register) – Shows recorded charge sales transactions
 - 🏷️ [Sales Invoice Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#sales-invoice-register) – Shows recorded sales invoices
 - 🔢 [Savings Deposit Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-deposit-register) – Shows recorded deposit transactions
