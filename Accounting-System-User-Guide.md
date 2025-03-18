@@ -24,7 +24,6 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🧾 [Acknowledgement Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Acknowledgment-Receipt-Register) – Shows recorded acknowledgment receipts
 - 📆 [Aging of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Aging-of-Accounts) – Monitor overdue balances
 - 📥 [Collection Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Collection-Receipt-Register) – Shows recorded collection receipts
-- 📊 [Collection Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#collection-report) – Summarize cash inflows
 - 🏛️ [CV Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#cv-register) – Shows recorded disbursements
 - 📈 [Financial Statement](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#financial-statement) – View income, expenses, and financial position
 - 📖 [General Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#general-ledger) – Full history of account transactions
