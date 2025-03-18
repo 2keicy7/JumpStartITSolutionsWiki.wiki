@@ -1,0 +1,2 @@
+# 🏆 Welcome to the Point of Sale System User Guide!
+This guide provides a step-by-step walkthrough of all features, transactions, reports, and reference tables in the **Point of Sale System.** Whether you're processing **sales**, managing **inventory**, generating **reports**, or configuring **system settings**, this guide will help you navigate with ease.
