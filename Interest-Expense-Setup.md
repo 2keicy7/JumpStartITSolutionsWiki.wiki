@@ -1,4 +1,4 @@
-# Interest Expense
+# Interest Expense Setup
 This setting allows you to set the default debit and credit account titles for recording interest expenses, along with the applicable annual interest rate. By configuring these settings, you ensure consistent and accurate accounting for interest expenses across your financial records.
 
 ## How to access the form
