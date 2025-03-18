@@ -12,10 +12,10 @@ Reports -> Aging of Accounts
 
 | Field | Description |
 | --- | --- |
-| As of | End date of the report.  |
+| As of | Set the end date for the aging report. Transactions up to this date will be considered in the aging calculation. |
 | GL Account | Select a [Chart of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Chart-of-Accounts). |
 | SL Account | The specific name linked to the General Account. |
-| No. of Days | Set specific number of days (below 31 days is considered current). |
+| No. of Days | Define custom aging ranges based on user preference. There are four sets available, allowing flexibility in categorizing overdue accounts. Accounts with payments or balances within **30 days or less** are considered **current.** |
 | Retrieve | Retrieve records. |
 | Set | Apply the No. of Days set. |
 | Print Report | Print the current retrieved records. |
