@@ -10,5 +10,8 @@ Reports -> Statement of Accounts
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Reports/Statement%20of%20Accounts/Screenshot_2.png)
 
+>[!IMPORTANT]
+To set up which accounts are included in the Statement of Accounts report, configure the settings in [Statement of Account](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Statement-of-Accounts).
+
 >[!NOTE]
 This report only includes past due accounts based on recorded transactions. Ensure that all payments and adjustments are properly recorded for accurate results.
