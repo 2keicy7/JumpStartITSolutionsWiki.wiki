@@ -57,7 +57,6 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library) – Business suppliers
 
 ### ⚙️ 4. System Administration (User & System Configuration)
-- 📃 [Account Master List](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#account-master-list) – Manage all system users
 - 🧹 [Clean NONE](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#clean-none) – Remove unnecessary records
 - 🔚 [Ending Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#ending-balance) – Set year-end balances
 - 🔄 [Forward Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#forward-balance) – Carry over previous balances
