@@ -12,7 +12,7 @@ Reports -> Accounts Schedule
 
 |Field|Description|
 |---|---|
-| As of | End date of the report. |
+| As of | Set the end date for the account schedule. Transactions up to this date will be considered in the account schedule calculation. |
 | Account | Select a [Chart of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Chart-of-Accounts). |
 | Office | Filter records by the selected [Office](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library) as assigned in the [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library). |
 | ✅ All | Select all office. |
