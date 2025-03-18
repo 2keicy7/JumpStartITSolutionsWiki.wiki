@@ -51,4 +51,4 @@ Please follow these steps in the given order before using the program. This will
 
 ## Next Step
 * 📖 Read more about the [**Accounting System**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Accounting-System-User-Guide)
-* 📖 Read more about the **POS System**
+* 📖 Read more about the [**POS System**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Point-of-Sale-System-User-Guide)
