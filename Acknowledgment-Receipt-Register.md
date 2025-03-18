@@ -1,5 +1,5 @@
 # Acknowledgment Receipt Register
-Shows recorded acknowledgment receipts
+Shows recorded acknowledgment receipts.
 
 ## How to access the form
 Reports -> Acknowledgment Receipt Register
