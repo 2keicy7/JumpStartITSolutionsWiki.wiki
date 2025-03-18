@@ -26,7 +26,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 📥 [Collection Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Collection-Receipt-Register) – Shows recorded collection receipts
 - 🏛️ [CV Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Cash-Check-Voucher-Register) – Shows recorded disbursements
 - 📈 [Financial Statement](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Financial-Statement) – View income, expenses, and financial position
-- 📖 [General Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#general-ledger) – Full history of account transactions
+- 📖 [General Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/General-Ledger) – Full history of account transactions
 - 📜 [JV Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#jv-register) – Shows recorded journal vouchers
 - 🏷️ [OR Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#or-register) – Shows recorded official receipts
 - 🛍️ [Purchase Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#purchase-book-register) – Shows recorded purchases
