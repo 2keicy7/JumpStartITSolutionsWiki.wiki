@@ -25,7 +25,7 @@ Please follow these steps in the given order before using the program. This will
     - 🔢 [Decimal Places](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Decimal-Places)
     - 🔄 [Forwarded Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Forwarded-Balance)
     - 🏭 [Function & Inventory](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Functions-and-Inventory)
-    - 💰 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Interest-Expense)
+    - 💰 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Interest-Expense-Setup)
     - 📖 [Passbook](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook)
         - 💵 [Deposit & Withdraw](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Passbook#deposit-and-withdrawal-default-accounts)
     - 🏧 [Post Cash Transaction](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Post-Cash-Transaction)
