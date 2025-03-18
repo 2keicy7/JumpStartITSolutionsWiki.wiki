@@ -61,7 +61,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🔚 [Ending Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Ending-Balance) – Set year-end balances
 - 🔄 [Forward Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Forward-Balance) – Carry over previous balances
 - 🧑‍🤝‍🧑 [Generate Customer List](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Generate-Customer-List) – Auto-create customer lists
-- 💸 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#interest-expense) – Track interest charges
+- 💸 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Interest-Expense) – Track interest charges
 - 🔐 [Manage Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#manage-accounts) – User access control
 - ⚙️ [Options](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#options) – System-wide settings
 - 💻 [User Account Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#user-account-library) – Manage user profiles
