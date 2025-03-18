@@ -64,7 +64,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 💸 [Interest Expense](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Interest-Expense) – Track interest charges
 - 🔐 [Manage Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Manage-Account) – Manage Financial Statement Account Order
 - ⚙️ [Options](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Options-Form) – System-wide settings
-- 💻 [User Account Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#user-account-library) – Manage user profiles
+- 💻 [User Account Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/User-Account-Library) – Manage user profiles
 
 ### 🔹 Final Touches
 This guide will continuously be updated with detailed instructions for each form. Feel free to explore and bookmark this page for quick access!
