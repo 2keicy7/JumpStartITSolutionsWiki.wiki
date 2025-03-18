@@ -33,7 +33,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🛒 [Sales Book Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Sales-Book-Register) – Shows recorded charge sales transactions
 - 🏷️ [Sales Invoice Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Sales-Invoice-Register) – Shows recorded sales invoices
 - 🔢 [Savings Deposit Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-deposit-register) – Shows recorded deposit transactions
-- 💸 [Savings Withdrawal Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#savings-withdrawal-register) – Shows recorded withdrawal transactions
+- 💸 [Savings Withdrawal Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Savings-Withdrawal-Register) – Shows recorded withdrawal transactions
 - 📜 [Statement of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#statement-of-accounts) – Customer balance summaries
 - 📂 [Subsidiary Ledger](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#subsidiary-ledger) – Detailed breakdown per account
 - ⚖️ [Trial Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#trial-balance) – Verify account balances before reporting
