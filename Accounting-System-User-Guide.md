@@ -20,7 +20,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 💸 [Savings Withdrawal](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Savings-Withdrawal) – Record withdrawal transactions
 
 ### 📊 2. Reports (Financial Analysis & Summaries)
-- 📑 [Accounts Schedule](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#accounts-schedule) – Overview of account balances
+- 📑 [Accounts Schedule](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Accounts-Schedule) – Overview of account balances
 - 🧾 [Acknowledgement Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#acknowledgement-receipt-register) – Shows recorded acknowledgment receipts
 - 📆 [Aging of Accounts](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#aging-of-accounts) – Monitor overdue balances
 - 📥 [Collection Receipt Register](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#collection-receipt-register) – Shows recorded collection receipts
