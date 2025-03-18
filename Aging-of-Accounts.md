@@ -21,5 +21,5 @@ Reports -> Aging of Accounts
 | Print Report | Print the current retrieved records. |
 
 >[!CAUTION]
-> The **Aging of Accounts** report in the Accounting System may generate inconsistent results since it does not track scheduled payments like an amortization schedule in the Lending System. Any payment, regardless of the amount, will be considered as **current** if the last payment date falls within the selected range (e.g., 31 days or below). Users should carefully review payment histories to ensure accurate aging analysis.
+> The **Aging of Accounts** report in the Accounting System may generate inconsistent results since it does not track scheduled payments like an amortization schedule in the Lending System. Any payment, regardless of the amount, will be considered as **current** if the last payment date falls within the selected range (e.g., 30 days or below). Users should carefully review payment histories to ensure accurate aging analysis.
 
