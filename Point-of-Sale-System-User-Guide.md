@@ -8,7 +8,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 
 ## 📌 Table of Contents
 ### 🔹 1. Transactions (Daily Sales & Inventory Movements)
-- 🛒 Cash Sales – Record sales on cash
+- 🛒 [Cash Sales](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Cash-Sales-Form) – Record sales on cash
 - 💳 Charge Sales – Record sales on credit
 - 🔄 Customer Return – Handle returned items
 - 🛠️ Damaged Items/Adjustments – Adjust stock for damaged goods
