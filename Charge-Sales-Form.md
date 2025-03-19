@@ -24,6 +24,7 @@ Only the **Customer Name** and **Remarks** fields can be modified or edited. All
 ### 🖨️ Printing Receipts
 - Select a transaction from the **Transaction List.**
 - Click **Print (F2).**
+- Press ⌨ **Esc** when you're done.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Transactions/Charge%20Sales/Reprint.png)
 
