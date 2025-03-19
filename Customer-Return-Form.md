@@ -40,6 +40,8 @@ Transactions -> Customer Return
 - Click **Edit (F3)** to modify the receipt details.
 - Modify the **Date**, **Verifier** or **Debit Account** as needed.
 - Click **Add Item** to add more items to return.
+- Click **Edit** to edit the quantity of an item.
+- Click **Delete** to delete an item.
 - Click **Save (F5)** to apply the changes.
 
 ### 🖨️ Printing Receipts
