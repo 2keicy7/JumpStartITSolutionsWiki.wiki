@@ -5,3 +5,60 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - Click on any section below to jump directly to that topic.
 - Each section includes a **detailed explanation and step-by-step instructions**.
 - Look for **icons** to quickly identify different types of sections.
+
+## 📌 Table of Contents
+### 🔹 1. Transactions (Daily Sales & Inventory Movements)
+- 🛒 Cash Sales – Record sales on cash
+- 💳 Charge Sales – Record sales on credit
+- 🔄 Customer Return – Handle returned items
+- 🛠️ Damaged Items/Adjustments – Adjust stock for damaged goods
+- 💰 Post Transaction (Cash) – Finalize cash-based sales transactions
+- 💳 Post Transaction (Charge) – Finalize charge-based sales transactions
+- 📦 Purchase Return – Return purchased items to suppliers
+- 🛍️ Purchases – Record new inventory purchases
+- 📦 Transfer In/Out – Move inventory between locations
+
+### 📊 2. Reports (Sales, Inventory & Financial Summaries)
+- 💵 Cash Sales Report – Summary of cash transactions
+- 💳 Charge Sales Report – Summary of charge transactions
+- 📜 Customer's Accounts Receivable – Track outstanding balances
+- 🧑‍🤝‍🧑 Customer's Report – View customer details and transactions
+- 📅 Daily Cash Sales Report – Cash sales per day
+- 📅 Daily Charge Sales Report – Charge sales per day
+- 📈 Gross Profit Report – Sales profitability analysis
+- 📦 Inventory Report – Stock levels and movements
+- ⚠️ Items for Re-Order – Items that need restocking
+- 👥 Member Sales Report – Sales attributed to members/customers
+- 📂 Posted Transactions – Finalized transactions log
+- 🏷️ Pricing Markup Report – Compare cost vs. selling price
+- 🛍️ Purchase Report – Record of all purchases made
+- 📊 Sales Report – Overall sales summary
+- 🏆 Top Items Sold – Best-selling products
+
+### 📚 3. Reference Tables (Data Management)
+- 📃 Beginning Balance – Record existing inventory
+- 📦 Category Library – Organize products by category
+- 💒 [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library) – Marital status classifications
+- 🧑‍🤝‍🧑 [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library) – List of registered customers
+- 🎓 [Educational Attainment Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Educational-Attainment-Library) – Record education levels
+- 🏢 [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Employee-Type-Library) – Define employment categories
+- 🏭 [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library) – Business department roles
+- 🚻 [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gender-Library) – Gender classifications
+- 📦 Item Library – List of all inventory items
+- 💼 [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library) – List of job titles
+- 🏬 [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library) – Company branches/departments
+- 👔 [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library) – Employee job roles
+- 🏷️ Price Name Library – Manage different pricing levels
+- 🤝 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library) – Define family ties
+- ⛪ [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library) – Religious affiliations
+- 📑 [Report Header Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#report-header-library) – Custom report branding
+- 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library) – Business suppliers
+- 📦 Unit Library – Define measurement units for items
+
+### ⚙️ 4. System Administration (User & System Configuration)
+- 🔄 Forward Beginning Balance – Carry over previous balances
+- ⚙️ Options – System-wide settings customization
+- 💻 User Account Library – Manage user profiles and access
+
+### 🔹 Final Touches
+This guide will continuously be updated with detailed instructions for each form. Feel free to explore and bookmark this page for quick access!
