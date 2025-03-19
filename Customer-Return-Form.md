@@ -33,7 +33,7 @@ Transactions -> Customer Return
 
 - Select a verifier by clicking the **Select** button next to the **Verify By** field.
 - Select a debit account by clicking the **Select** button next to the **Debit Account** field.
-- Click **Save (F5)** to apply the changes.
+- Click **Save (F5)** when you're done.
 
 ### ✏️ Editing an Existing Customer Return
 - Select a transaction from the **Transaction List.**
