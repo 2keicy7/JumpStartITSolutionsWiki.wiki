@@ -10,7 +10,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 ### 🔹 1. Transactions (Daily Sales & Inventory Movements)
 - 🛒 [Cash Sales](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Cash-Sales-Form) – Record sales on cash
 - 💳 [Charge Sales](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Charge-Sales-Form) – Record sales on credit
-- 🔄 Customer Return – Handle returned items
+- 🔄 [Customer Return](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Return-Form) – Handle returned items
 - 🛠️ Damaged Items/Adjustments – Adjust stock for damaged goods
 - 💰 Post Transaction (Cash) – Finalize cash-based sales transactions
 - 💳 Post Transaction (Charge) – Finalize charge-based sales transactions
