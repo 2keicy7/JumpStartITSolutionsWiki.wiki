@@ -20,7 +20,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 
 ### 📊 2. Reports (Sales, Inventory & Financial Summaries)
 - 💵 [Cash Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Cash-Sales-Report) – Summary of cash transactions
-- 💳 Charge Sales Report – Summary of charge transactions
+- 💳 [Charge Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Charge-Sales-Report) – Summary of charge transactions
 - 📜 Customer's Accounts Receivable – Track outstanding balances
 - 🧑‍🤝‍🧑 Customer's Report – View customer details and transactions
 - 📅 Daily Cash Sales Report – Cash sales per day
