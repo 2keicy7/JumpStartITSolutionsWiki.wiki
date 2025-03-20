@@ -36,7 +36,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🏆 [Top Items Sold](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Top-Items-Sold) – Best-selling products
 
 ### 📚 3. Reference Tables (Data Management)
-- 📃 Beginning Balance – Record existing inventory
+- 📃 [Beginning Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Beginning-Balance-Library) – Record existing inventory
 - 📦 [Category Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Category-Library) – Organize products by category
 - 💒 [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library) – Marital status classifications
 - 🧑‍🤝‍🧑 [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library) – List of registered customers
