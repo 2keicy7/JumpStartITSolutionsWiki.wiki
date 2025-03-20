@@ -48,7 +48,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 💼 [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library) – List of job titles
 - 🏬 [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library) – Company branches/departments
 - 👔 [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library) – Employee job roles
-- 🏷️ Price Name Library – Manage different pricing levels
+- 🏷️ [Price Name Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Price-Name-Library) – Manage different pricing levels
 - 🤝 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library) – Define family ties
 - ⛪ [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library) – Religious affiliations
 - 📑 [Report Header Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#report-header-library) – Custom report branding
