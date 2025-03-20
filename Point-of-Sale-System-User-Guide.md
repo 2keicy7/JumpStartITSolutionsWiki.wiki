@@ -44,7 +44,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🏢 [Employee Type Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Employee-Type-Library) – Define employment categories
 - 🏭 [Function Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library) – Business department roles
 - 🚻 [Gender Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gender-Library) – Gender classifications
-- 📦 Item Library – List of all inventory items
+- 📦 [Item Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Item-Library) – List of all inventory items
 - 💼 [Occupation Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Occupation-Library) – List of job titles
 - 🏬 [Office Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Office-Library) – Company branches/departments
 - 👔 [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library) – Employee job roles
