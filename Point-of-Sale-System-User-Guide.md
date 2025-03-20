@@ -16,7 +16,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 💳 [Post Transaction (Charge)](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Post-Charge-Transaction-Form) – Finalize charge-based sales transactions
 - 📦 [Purchase Return](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Purchase-Return-Form) – Return purchased items to suppliers
 - 🛍️ [Purchases](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Purchases-Form) – Record new inventory purchases
-- 📦 Transfer In/Out – Move inventory between locations
+- 📦 [Transfer In/Out](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Transfer-In-Out-Form) – Move inventory between locations
 
 ### 📊 2. Reports (Sales, Inventory & Financial Summaries)
 - 💵 Cash Sales Report – Summary of cash transactions
