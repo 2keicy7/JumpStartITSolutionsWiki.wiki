@@ -26,8 +26,7 @@ Transactions -> Post Transactions (Cash)
 - Click **Save** button.
 
 >[!Note]
-Upon posting, you are allowed to change or add an entry on the **Debit** side only. This is useful if your entity uses multiple Cash in Bank accounts that change daily.  
-⚠️ Ensure that you select the correct Debit Account, as it directly affects financial records.
+Upon posting, you are allowed to change or add an entry on the **Debit** side only. If your entity uses multiple accounts, ensure that you select the correct **Debit Account**, as it directly affects financial records.  
 
 ### 🔎 Search for Unposted Transactions
 - Select a [**Function.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library)
