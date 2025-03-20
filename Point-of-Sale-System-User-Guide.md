@@ -62,3 +62,6 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 
 ### 🔹 Final Touches
 This guide will continuously be updated with detailed instructions for each form. Feel free to explore and bookmark this page for quick access!
+
+## Next Steps
+📖 Read more about the [POS System](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Point-of-Sale-System-User-Guide)
