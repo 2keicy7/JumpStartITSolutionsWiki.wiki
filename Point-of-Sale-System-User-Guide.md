@@ -12,7 +12,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 💳 [Charge Sales](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Charge-Sales-Form) – Record sales on credit
 - 🔄 [Customer Return](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Return-Form) – Handle returned items
 - 📛 [Damaged Items/Adjustments](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Damaged-Items-Adjustments-Form) – Adjust stock for damaged goods
-- 💰 Post Transaction (Cash) – Finalize cash-based sales transactions
+- 💰 [Post Transaction (Cash)](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Post-Cash-Transaction-Form) – Finalize cash-based sales transactions
 - 💳 Post Transaction (Charge) – Finalize charge-based sales transactions
 - 📦 Purchase Return – Return purchased items to suppliers
 - 🛍️ Purchases – Record new inventory purchases
