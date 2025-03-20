@@ -27,7 +27,7 @@ The **POS Client (Terminal)** serves as the cashier's interface for processing s
 <table>
   <thead>
     <tr>
-      <th style="width: 220px;">Button</th>
+      <th style="width: 120px;">Button</th>
       <th>Description</th>
     </tr>
   </thead>
@@ -85,7 +85,7 @@ The **POS Client (Terminal)** serves as the cashier's interface for processing s
       <td>Used primarily in gasoline station transactions, where customers specify an amount instead of a quantity.<br> The cashier inputs the cash amount first, and the system automatically calculates the corresponding liters based on the current fuel price.</td>
     </tr>
     <tr>
-      <td><b>Override Account (Ctrl + O)</b></td>
+      <td><b>Override Account <span style="white-space: nowrap;">(Ctrl + O)</span></b></td>
       <td>Enables the cashier to override the default Debit and Credit accounts used in the transaction, allowing for special accounting adjustments.</td>
     </tr>
     <tr>
