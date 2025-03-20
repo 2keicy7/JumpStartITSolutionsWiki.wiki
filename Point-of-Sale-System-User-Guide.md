@@ -31,7 +31,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 👥 [Member Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Member-Sales-Report) – Sales attributed to members/customers
 - 📂 [Posted Transactions](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Posted-Transactions) – Finalized transactions log
 - 🏷️ [Pricing Markup Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Pricing-Markup-Report) – Compare cost vs. selling price
-- 🛍️ Purchase Report – Record of all purchases made
+- 🛍️ [Purchase Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Purchase-Report-Form) – Record of all purchases made
 - 📊 [Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Sales-Report) – Overall sales summary
 - 🏆 Top Items Sold – Best-selling products
 
