@@ -32,7 +32,7 @@ Transactions -> Damaged Items/Adjustments
 
 >[!IMPORTANT]
 > - If the adjustment is to **reduce** the quantity in the system, enter a **negative** sign **before** the quantity (e.g., **-10**).
-> - If the adjustment is to **add** quantity, simply enter the number without a sign (e.g., 10).
+> - If the adjustment is to **add** quantity, simply enter the number without a sign (e.g., **10**).
 
 ### ✏️ Editing an Existing Adjustment Entry
 - Select a transaction from the **Transaction List.**
