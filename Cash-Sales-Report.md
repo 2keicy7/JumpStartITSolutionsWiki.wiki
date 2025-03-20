@@ -1,5 +1,5 @@
 # Cash Sales Report
-The Cash Sales Report displays cash sales transactions, allowing users to review and analyze sales data.
+The **Cash Sales Report** displays cash sales transactions, allowing users to review and analyze sales data.
 
 ## How to access the form
 Reports -> Cash Sales Report
