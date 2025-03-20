@@ -56,7 +56,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 📦 [Unit Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Unit-Library) – Define measurement units for items
 
 ### ⚙️ 4. System Administration (User & System Configuration)
-- 🔄 Forward Beginning Balance – Carry over previous balances
+- 🔄 [Forward Beginning Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Forward-Beginning-Balance) – Carry over previous balances
 - ⚙️ Options – System-wide settings customization
 - 💻 User Account Library – Manage user profiles and access
 
