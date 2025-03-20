@@ -37,7 +37,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 
 ### 📚 3. Reference Tables (Data Management)
 - 📃 Beginning Balance – Record existing inventory
-- 📦 Category Library – Organize products by category
+- 📦 [Category Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Category-Library) – Organize products by category
 - 💒 [Civil Status Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Civil-Status-Library) – Marital status classifications
 - 🧑‍🤝‍🧑 [Customer Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library) – List of registered customers
 - 🎓 [Educational Attainment Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Educational-Attainment-Library) – Record education levels
