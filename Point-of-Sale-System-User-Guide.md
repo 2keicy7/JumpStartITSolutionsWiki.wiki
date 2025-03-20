@@ -33,7 +33,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 🏷️ [Pricing Markup Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Pricing-Markup-Report) – Compare cost vs. selling price
 - 🛍️ [Purchase Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Purchase-Report-Form) – Record of all purchases made
 - 📊 [Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Sales-Report) – Overall sales summary
-- 🏆 Top Items Sold – Best-selling products
+- 🏆 [Top Items Sold](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Top-Items-Sold) – Best-selling products
 
 ### 📚 3. Reference Tables (Data Management)
 - 📃 Beginning Balance – Record existing inventory
