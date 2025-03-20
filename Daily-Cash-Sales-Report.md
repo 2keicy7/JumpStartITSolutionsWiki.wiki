@@ -11,7 +11,9 @@ Reports -> Daily Cash Sales Report
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Reports/Daily%20Cash%20Sales/Daily%20Cash%20Sales%20Report.png)
 
 >[!TIP]
-The **Admin** can configure the system to automatically print the **Daily Cash Sales Report** instead of displaying it to the cashier. This helps prevent cashiers from adjusting their cash count to match the report.
+>The **Admin** can configure the system to automatically print the **Daily Cash Sales Report** instead of displaying it to the cashier. This helps prevent cashiers from adjusting their cash count to match the report.
+>
+>To set up a default signatory for the report, Please see [**Signatories**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Signatories) section.
 
 ## Cash Count
 
