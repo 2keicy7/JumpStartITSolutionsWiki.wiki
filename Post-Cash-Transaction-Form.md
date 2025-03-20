@@ -15,7 +15,7 @@ Transactions -> Post Transactions (Cash)
 - Select a [**Function.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Function-Library)
 - Select a **Cashier** or click the checkbox (✅ **All**) to select all Cashier.
 - Select a **Date.**
-- Click **Retrieve **button.
+- Click **Retrieve** button.
 - Select **one** or **more** rows by clicking the ✅ **checkbox** in each row, or click the checkbox beside the ✅ **Date** column to select **all** rows.
 - Click **Post (F1)**.
 
