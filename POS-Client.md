@@ -23,3 +23,16 @@ The **POS Client (Terminal)** serves as the cashier's interface for processing s
 | **Override Account (Ctrl + O)** | Enables the cashier to override the default Debit and Credit accounts used in the transaction, allowing for special accounting adjustments. |
 | **Reprint Receipt (Ctrl + R)** | Allows the cashier to reprint a previous receipt. The cashier can select which receipt to reprint from the Transactions Panel, making it useful for handling printer issues or customer requests. |
 | **Exit (F12)** | Closes the POS transaction window |
+
+## 📜 Step-by-Step Guide
+### 💵 Cash Transaction
+- Click **Scan Code (Ctrl + S)** if the focus is not in the **Product ID** field to enable barcode scanning mode.
+- If the product has no barcode, **Click Search Item (F1),** Press **Esc** key to close the window.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/POS%20Client/Search%20Item.png)
+
+- Input the item's **description.**
+- Press **Enter.**
+- Use the **Up** and **Down** arrow keys to navigate through the item list.
+- Press **Enter** to add the item of your choice.
+- Click **Search Customer (F2)**
