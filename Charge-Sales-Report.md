@@ -1,5 +1,5 @@
 # Charge Sales Report
-The **Charge Sales** Report displays charge sales transactions, allowing users to review and analyze sales data.
+The **Charge Sales Report** displays charge sales transactions, allowing users to review and analyze sales data.
 
 ## How to access the form
 Reports -> Charge Sales Report
