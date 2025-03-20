@@ -9,3 +9,6 @@ Reports -> Pricing Markup Report
 ## Pricing Markup Report Form
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Reports/Pricing%20Markup%20Report/Pricing%20Markup%20Report.png)
+
+>[!TIP]
+The **Pricing Markup** of an item can be set in the [Item Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Item-Library).
