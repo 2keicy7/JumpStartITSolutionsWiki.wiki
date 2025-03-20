@@ -19,7 +19,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 📦 [Transfer In/Out](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Transfer-In-Out-Form) – Move inventory between locations
 
 ### 📊 2. Reports (Sales, Inventory & Financial Summaries)
-- 💵 Cash Sales Report – Summary of cash transactions
+- 💵 [Cash Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Cash-Sales-Report) – Summary of cash transactions
 - 💳 Charge Sales Report – Summary of charge transactions
 - 📜 Customer's Accounts Receivable – Track outstanding balances
 - 🧑‍🤝‍🧑 Customer's Report – View customer details and transactions
