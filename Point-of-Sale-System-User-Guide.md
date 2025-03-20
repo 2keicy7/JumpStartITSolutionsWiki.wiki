@@ -26,7 +26,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 📅 [Daily Cash Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Daily-Cash-Sales-Report) – Cash sales per day
 - 📅 [Daily Charge Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Daily-Charge-Sales-Report) – Charge sales per day
 - 📈 [Gross Profit Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gross-Profit-Report) – Sales profitability analysis
-- 📦 Inventory Report – Stock levels and movements
+- 📦 [Inventory Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Inventory-Report) – Stock levels and movements
 - ⚠️ Items for Re-Order – Items that need restocking
 - 👥 Member Sales Report – Sales attributed to members/customers
 - 📂 Posted Transactions – Finalized transactions log
