@@ -28,7 +28,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 📈 [Gross Profit Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Gross-Profit-Report) – Sales profitability analysis
 - 📦 [Inventory Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Inventory-Report) – Stock levels and movements
 - ⚠️ [Items for Re-Order](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Items-for-Reorder) – Items that need restocking
-- 👥 Member Sales Report – Sales attributed to members/customers
+- 👥 [Member Sales Report](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Member-Sales-Report) – Sales attributed to members/customers
 - 📂 Posted Transactions – Finalized transactions log
 - 🏷️ Pricing Markup Report – Compare cost vs. selling price
 - 🛍️ Purchase Report – Record of all purchases made
