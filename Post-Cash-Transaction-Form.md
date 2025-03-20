@@ -35,7 +35,7 @@ Upon posting, you are allowed to change or add an entry on the **Debit** side on
 - Click the checkbox (✅ **Show all transactions**).
 - If there are rows, identify the dates of the unposted transactions.  
 - Uncheck the checkbox (✅ **Show all transactions**) before proceeding.  
-- Follow the steps on how to post a transaction.
+- Follow the steps on [**how to post a transaction.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Post-Cash-Transaction-Form#%EF%B8%8F-posting-a-cash-transaction)
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Transactions/Post%20Cash%20Sales/Show%20All%20Transactions.png)
 
