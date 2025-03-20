@@ -58,7 +58,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 ### ⚙️ 4. System Administration (User & System Configuration)
 - 🔄 [Forward Beginning Balance](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Forward-Beginning-Balance) – Carry over previous balances
 - ⚙️ [Options](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Options-Form-(POS)) – System-wide settings customization
-- 💻 User Account Library – Manage user profiles and access
+- 💻 [User Account Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/User-Account-Library-(POS)) – Manage user profiles and access
 
 ### 🔹 Final Touches
 This guide will continuously be updated with detailed instructions for each form. Feel free to explore and bookmark this page for quick access!
