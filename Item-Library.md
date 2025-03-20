@@ -1,6 +1,5 @@
 # Item Library
-The Item Library form is used to record and manage a list of items. It features flexible search and filter options, allowing users to look up items by description or code, refine results by category, function, or status (Active or Inactive), and sort the list in ascending or descending order. 
-
+The **Item Library** form is used to record and manage a list of items.
 ## How to access the form
 Reference Table -> Item Library
 
@@ -75,8 +74,7 @@ Reference Table -> Item Library
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Item%20Library/Screenshot_9.png)
 
-## Copy Item
-The Copy button allows users to duplicate an existing item and assign it to a different function. This feature helps users avoid manually encoding the same item multiple times for different functions. Instead of re-entering all the details, users can quickly copy an item and make necessary adjustments, ensuring consistency across different functions while saving time.
+## Copy an Item
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Item%20Library/Screenshot_11.png)
 
@@ -97,4 +95,4 @@ Allows users to copy items from one function to another, making it easier to man
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Item%20Library/Screenshot_12.png)
 
 > [!CAUTION]
-Ensure that you assign the correct chart of accounts, as all items within this category will inherit them when transactions are forwarded to the Accounting System. Incorrect entries may lead to inconsistencies in your records.
+Ensure that you assign the correct chart of accounts, as all items within the destination function will inherit them when transactions are forwarded to the Accounting System. Incorrect entries may lead to inconsistencies in your records.
