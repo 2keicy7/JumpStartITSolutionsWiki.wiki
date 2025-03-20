@@ -53,7 +53,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - ⛪ [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library) – Religious affiliations
 - 📑 [Report Header Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#report-header-library) – Custom report branding
 - 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library) – Business suppliers
-- 📦 Unit Library – Define measurement units for items
+- 📦 [Unit Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Unit-Library) – Define measurement units for items
 
 ### ⚙️ 4. System Administration (User & System Configuration)
 - 🔄 Forward Beginning Balance – Carry over previous balances
