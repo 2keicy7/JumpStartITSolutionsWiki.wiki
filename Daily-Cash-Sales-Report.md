@@ -1,5 +1,5 @@
 # Daily Cash Sales Report
-The **Daily Cash Sales Report** is used by cashiers at the end of their shift to review their transactions. It also serves as a tracking tool for administrators to monitor daily cash sales activity.
+The **Daily Cash Sales Report** is used to track cashier's daily cash transaction.
 
 ## How to access the form
 Reports -> Daily Cash Sales Report
