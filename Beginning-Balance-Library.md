@@ -13,7 +13,7 @@ Reference Table -> Beginning Balance Library
 ## 📜 Step-by-Step Guide
 ### 📝 Add New Item
 - Click **New (F3)**.
-- Scan item's barcode or Search item by clicking browse button.
+- Scan item's barcode or Search item by clicking [**Browse**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Beginning-Balance-Library#-browse-item-form) button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Beginning%20Balance%20Library/Add%20New%20Item.png)
 
