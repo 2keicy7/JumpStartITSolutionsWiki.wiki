@@ -73,7 +73,7 @@ The **POS Client (Terminal)** serves as the cashier's interface for processing s
       <td>Suspends a transaction temporarily so the cashier can process another transaction first,<br> then resumes the suspended transaction later.</td>
     </tr>
     <tr>
-      <td><b>Scan Code (Ctrl + S)</b></td>
+      <td><b>Scan Code <span style="white-space: nowrap;">(Ctrl + S)</span></b></td>
       <td>Activates barcode scanning mode to quickly input products without manual entry.</td>
     </tr>
     <tr>
