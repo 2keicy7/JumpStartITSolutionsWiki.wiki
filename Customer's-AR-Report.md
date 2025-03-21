@@ -10,5 +10,11 @@ Reports -> Customer's AR Report
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/Reports/Customer's%20AR/Customer's%20AR.png)
 
+| Field | Description |
+| ----- | ----------- |
+| Company | The **Company** or **Office** the customer belongs to. |
+| Type | The job type of the customer (e.g. Casual, Regular, or Job Order). |
+| Function | The area where the customer has a charge transaction. |
+
 >[!Note]
 This report is exported in Excel format for further processing and analysis.
