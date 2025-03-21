@@ -19,5 +19,3 @@ Displays a list of years along with their statuses, indicating whether they are 
 > [!CAUTION]
 > Once an annual report for a year is completed, it is advisable to mark the year as **"Closed"** to prevent any further transactions. This helps ensure the integrity of your financial records and safeguards against unintentional changes to finalized reports.
 
-![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Options/Screenshot_4.png)
-
