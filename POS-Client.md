@@ -27,7 +27,7 @@ The **POS Client (Terminal)** serves as the cashier's interface for processing s
 ## 📜 Step-by-Step Guide
 ### 💵 Cash Transaction
 - Click **Scan Code (Ctrl + S)** if the focus is not in the **Product ID** field to enable barcode scanning mode.
-- If the product has no barcode, **Click Search Item (F1).
+- If the product has no barcode, **Click Search Item (F1).**
 
 >[!TIP]
 Press **Esc** key to close a form.
@@ -35,7 +35,6 @@ Press **Esc** key to close a form.
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/POS/POS%20Client/Search%20Item.png)
 
 - Input the item's **description.**
-- Press **Enter.**
 - Use the **Up** and **Down** arrow keys to navigate through the item list.
 - Press **Enter** to add the item of your choice.
 - Click **Search Customer (F2)**
