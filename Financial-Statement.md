@@ -14,3 +14,6 @@ Reports -> Financial Statement
 |---|---|
 | Functions with Inventory | Functions where inventory values are retrieved from the POS System and included in the financial report. |
 | Functions without Inventory | Functions that do not have inventory data from the POS System, and their values are calculated without inventory impact. |
+
+>[!TIP]
+To add a function to the **"Functions with Inventory"** list, set it up in Options Form → [**Functions & Inventory.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Functions-and-Inventory)
