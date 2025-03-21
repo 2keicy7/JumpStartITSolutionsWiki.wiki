@@ -48,7 +48,7 @@ Transactions -> Cash/Check Voucher
   - Users can filter transactions by **Date Range** and sort by **Date** or **Reference No.** to quickly locate transactions.
   - Users can search for a specific Reference No. by entering the number only (e.g., entering "150" to find "CV-000000150") and pressing **Enter**. The system will automatically match the full reference number based on the entered digits. For a more comprehensive search, click "View All Records" to allow the system to search the entire range.
 - 📂 **Import from Excel:** If applicable, users can load multiple entries in a transaction from an Excel file.
-- 🖥️ **Preview Button** – Click **Preview** to generate a check preview. This opens a list of available check formats from the [**Bank Account Library**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Bank-Account-Library#setup-check-fields) Form, allowing users to select the correct format.
+- 🖥️ **Preview Button** – Click **Preview** to generate a check preview. This opens a list of available check formats from the [**Bank Account Library Form**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Bank-Account-Library), allowing users to select the correct format.
 - 🖨️ **Print Check Button** – Click Print Check to directly print the check.
 - ✏️ The check layout and fields can be modified or adjusted in the [**Bank Account Library Form.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Bank-Account-Library#setup-check-fields)
 
