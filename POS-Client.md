@@ -24,8 +24,15 @@ The **POS Client (Terminal)** serves as the cashier's interface for processing s
 | **Reprint Receipt (Ctrl + R)** | Allows the cashier to reprint a previous receipt. The cashier can select which receipt to reprint from the Transactions Panel, making it useful for handling printer issues or customer requests. |
 | **Exit (F12)** | Closes the POS transaction window |
 
+
 ## 📜 Step-by-Step Guide
 This guide provides a step-by-step walkthrough of POS Client features.
+
+### 📌 Table of Contents
+- 💵 Cash Transactions
+- 💳 Charge Transactions
+- ⏩ Quick Pick
+- 🛑 Suspend or Resume
 
 ### 📦 Add an Item
 - Click **Scan Code (Ctrl + S)** if the focus is not in the **Product ID** field to enable barcode scanning mode.
