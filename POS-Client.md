@@ -31,5 +31,5 @@ This guide provides a step-by-step walkthrough of POS Client features.
 ### 📌 Table of Contents
 - 💵 [Cash Transactions](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Cash-Transaction)
 - 💳 [Charge Transactions](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Charge-Transaction)
-- ⏩ Quick Pick
+- ⏩ [Quick Pick](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Quick-Pick)
 - 🛑 Suspend or Resume
