@@ -11,7 +11,6 @@ Reports -> Subsidiary Ledger
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Reports/Subsidiary%20Ledger/Screenshot_2.png)
 
 >[!TIP]
-Use the **Subsidiary Ledger** form to retrieve all transactions recorded under a specific account. To view all entries linked to a particular name, check the All checkbox next to GL Account to include all records, and then choose the SL Account. This will help you review all transactions associated with that account.
-
->[!TIP]
-You can also use the **Subsidiary Ledger** form to identify which names are linked to a specific GL Account. To do this, select the GL Account, check the All checkbox next to SL Account, and run the report. This will show all SL Accounts (names) associated with the selected GL Account.
+>Use the **Subsidiary Ledger** form to retrieve all transactions recorded under a specific account. To view all entries linked to a particular name, >check the All checkbox next to GL Account to include all records, and then choose the SL Account. This will help you review all transactions associated >with that account.
+>
+>You can also use the **Subsidiary Ledger** form to identify which names are linked to a specific GL Account. To do this, select the GL Account, check >the All checkbox next to SL Account, and run the report. This will show all SL Accounts (names) associated with the selected GL Account.
