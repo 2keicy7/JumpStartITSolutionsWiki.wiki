@@ -64,3 +64,20 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 - Locate the excel file.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/12.%20Locate%20the%20excel%20file.png)
+
+- Match the number of **Account Titles** from the Excel file.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/13.%20Match%20Account%20Title.png)
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/18.%20Match%20Account%20Title.png)
+
+- Click **OK.**
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/14.%20Verification%20Successful.png)
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/15.%20Hooray%20your%20entry%20is%20a%20success.png)
+
+## ⚠ Common Issues
+### 1️⃣ Column Mapping does not match
+- **Issue :** This occurs when the number of formatted columns does not match the number of account titles selected in the **Upload Options** form.
+- **Solution :** Ensure that the number of selected columns in your Excel file corresponds exactly to the number of account titles chosen in the Upload Options. Adjust the selection and try again.
