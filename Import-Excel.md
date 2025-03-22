@@ -1,6 +1,25 @@
 # Import Excel
 The **Import Excel** feature allows users to directly import data from an Excel file into the Accounting System, making data entry faster and more convenient. Instead of manually encoding entries one by one, users can format their file and upload it, making the process faster and more efficient, especially when handling large amounts of data.
 
+## 📌 Formatting Guidelines for Excel Import
+### 1️⃣ ID Number/Account Number and Name are Mandatory
+- Column **A:** Must contain the **ID Number** or **Account Number.**
+- Column **B:** Must contain the **Name** of the account.
+
+### 2️⃣ Amount Columns
+- After **Column B,** all columns represent **amount values.**
+- You can have as many columns as needed, as long as they match the **Account Titles** when uploading.
+
+### 3️⃣ (Optional) Remark Column
+- A **remarks column** can be added at the **very end** if needed.
+
+### 4️⃣ Header Names Are for User Reference Only
+- The **header names** (e.g., "AR Trade", "AP Trade", "Sales") do **NOT** affect the Account Titles in the system.
+- These headers are for easier identification when mapping to system Account Titles.
+
+### 5️⃣ First Row Must Be the Header
+- The first row should contain column headers to help the user identify and map their data correctly during import.
+
 ## 📜 Step-by-Step Guide
 ### ✔ Prepare and Format the Excel File
 - Ensure there are no **extra formatting, merged cells, or special styles** in the columns and rows.
