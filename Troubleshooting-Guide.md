@@ -12,7 +12,7 @@ This page provides solutions for common issues encountered while using the syste
 
 **Solutions:**
 - [**Enable MSDTC**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Enable-MSDTC) on both the **Server** and **Client.**
-- Check the firewall settings and allow necessary ports.
+- Check the [**firewall settings**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Firewall-Settings) and allow necessary ports.
 - Restart the computer and try again.
 
 ## Next Step
