@@ -2,7 +2,7 @@
 This page provides solutions for common issues encountered while using the system. If you experience errors such as being unable to save transactions, connectivity problems, or system malfunctions, refer to the troubleshooting steps outlined here. Possible causes may include settings related to MSDTC, firewall restrictions, or network configurations. Follow the step-by-step instructions to resolve the issue efficiently.
 
 ### 📌 Table of Contents
-- ⚠️ [Cannot Save Transactions](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/_new#%EF%B8%8F-cannot-save-transactions)
+- ⚠️ [Cannot Save Transactions](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Troubleshooting-Guide#%EF%B8%8F-cannot-save-transactions)
 - ➕ (More issues will be added in the future...)
 
 ### ⚠️ Cannot Save Transactions
