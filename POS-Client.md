@@ -21,7 +21,7 @@ The **POS Client (Terminal)** serves as the cashier's interface for processing s
 | **Add Serial # (Ctrl + N)** | Opens a field to input a serial number for items that require tracking, such as electronics. |
 | **Enter Cash (Ctrl + C)** | Used primarily in gasoline station transactions, where customers specify an amount instead of a quantity. The cashier inputs the cash amount first, and the system automatically calculates the corresponding liters based on the current fuel price. |
 | **Override Account (Ctrl + O)** | Enables the cashier to override the default Debit and Credit accounts used in the transaction, allowing for special accounting adjustments. |
-| **Reprint Receipt (Ctrl + R)** | Allows the cashier to reprint a previous receipt. The cashier can select which receipt to reprint from the Transactions Panel, making it useful for handling printer issues or customer requests. |
+| **Reprint Receipt (Ctrl + R)** | Allows the cashier to reprint a previous receipt. The cashier can select which receipt to reprint from the **Transactions Panel**, making it useful for handling printer issues or customer requests. |
 | **Exit (F12)** | Closes the POS transaction window |
 
 
