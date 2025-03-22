@@ -33,3 +33,8 @@ This guide provides a step-by-step walkthrough of POS Client features.
 - 💳 [Charge Transactions](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Charge-Transaction)
 - ⏩ [Quick Pick](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Quick-Pick)
 - 🛑 [Suspend or Resume](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Suspend-or-Resume)
+
+## Next Step
+* 📖 Read more about the [**Accounting System**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Accounting-System-User-Guide)
+* 📖 Read more about the [**POS System**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Point-of-Sale-System-User-Guide)
+* 📖 Read more about the [**Troubleshooting Guide**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Troubleshooting-Guide)
