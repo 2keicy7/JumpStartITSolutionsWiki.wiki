@@ -29,7 +29,7 @@ Reference Table -> Chart of Accounts
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_005.png)
 
-- Click Edit button.
+- Click **Edit (F2)** button.
 - Edit any details you want to change.
 - Click **Save (F3)** button.
 
