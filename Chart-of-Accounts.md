@@ -7,7 +7,7 @@ Reference Table -> Chart of Accounts
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_002.png)
 
 ## Add New Account Title
-- Click New button
+- Click **New (F3)** button
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_003.png)
 
@@ -19,25 +19,25 @@ Reference Table -> Chart of Accounts
   - Indicates how the account is represented in the financial statement report.
   - \+ (Positive) means that the account's amount will be **included** in the total amount.
   - \- (Negative) means that the account's amount will be **subtracted** from the total amount.
-- Click Save when you're done.
+- Click **Save (F3)** when you're done.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_004.png)
 
 ## Edit an Account Title
 - Select an account title you want to edit.
-- Click Details button.
+- Click **Details (F1)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_005.png)
 
 - Click Edit button.
 - Edit any details you want to change.
-- Click Save.
+- Click **Save (F3).**
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_006.png)
 
 ## Delete an Account Title
 - Select an account title you want to delete.
-- Click Delete button.
+- Click **Delete (F4)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_007.png)
 
