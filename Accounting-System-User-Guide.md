@@ -53,7 +53,7 @@ This guide provides a step-by-step walkthrough of all features, transactions, re
 - 👔 [Position Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Position-Library) – Employee job roles
 - 🤝 [Relationship Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Relationship-Library) – Define family ties
 - ⛪ [Religion Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Religion-Library) – Religious affiliations
-- 📑 Report Header Library – Custom report branding
+- 📑 [Report Header Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Report-Header-Library) – Custom report branding
 - 🚚 [Supplier Library](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Supplier-Library) – Business suppliers
 
 ### ⚙️ 4. System Administration (User & System Configuration)
