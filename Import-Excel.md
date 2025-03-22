@@ -86,4 +86,4 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 ### 1️⃣ Column Mapping does not match
 - **Issue :** This occurs when the number of formatted columns does not match the number of account titles selected in the **Upload Options** form.
 - **Solution :** Ensure that the number of selected columns in your Excel file corresponds exactly to the number of account titles chosen in the Upload Options. Adjust the selection and try again.
-- Review [**Prepare and Format Excel File**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel/_edit#-prepare-and-format-the-excel-file), 
+- Review [**Prepare and Format Excel File**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel/_edit#-prepare-and-format-the-excel-file), [**Cell Formatting,**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-cell-formatting) [**Fill Blanks with Zero,**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-fill-blanks-with-zero) and [**Match Account Titles.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-match-account-titles)
