@@ -12,6 +12,7 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/02.%20Clear%20rows.png)
 
+### ✔ Cell Formatting.
 - Select the range of cells that include the amounts, even if some are empty.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/03.%20Highlight%20Cells%20to%20format.png)
@@ -27,6 +28,7 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/05.%20Format%20to%20Number.png)
 
+### ✔ Fill Blanks with Zero
 - Click **Find & Select.**
 - Click **Go To Special.**
 
@@ -51,12 +53,14 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/09.%20Fill%20Blanks%20with%20zero.png)
 
+### ✔ Upload Excel file
 - Open the desired form in the Accounting System, such as Acknowledgement Receipt, Cash/Check Voucher, or Journal Voucher.
 - In this example, we will upload data into the Acknowledgement Receipt form.
 - Click **Import Excel button.**
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/10.%20Click%20Import%20Excel.png)
 
+### ✔ Locate the file
 - Click **Browse** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/11.%20Import%20Excel%20form.png)
@@ -65,6 +69,7 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/12.%20Locate%20the%20excel%20file.png)
 
+### ✔ Match Account Titles
 - Match the number of **Account Titles** from the Excel file.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/13.%20Match%20Account%20Title.png)
