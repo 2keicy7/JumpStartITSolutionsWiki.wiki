@@ -73,7 +73,7 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/09.%20Fill%20Blanks%20with%20zero.png)
 
 ### ✔ Upload Excel file
-- Open the desired form in the Accounting System, such as Acknowledgement Receipt, Cash/Check Voucher, or Journal Voucher.
+- Open the desired form in the Accounting System, such as [**Acknowledgement Receipt**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Acknowledgement-Receipt), [**Cash/Check Voucher**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Cash-Check-Voucher), or [**Journal Voucher**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Journal-Voucher).
 - In this example, we will upload data into the Acknowledgement Receipt form.
 - Click **Import Excel button.**
 
