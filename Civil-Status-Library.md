@@ -1,5 +1,5 @@
 # 💒 Civil Status Library
-The Civil Status Library form is used to record and manage the civil status of individuals. It allows users to define and customize status options.
+The **Civil Status Library** form is used to record and manage the civil status of individuals. It allows users to define and customize status options.
 
 ## 🧭 How to access the form
 Reference Table -> Civil Status Library
