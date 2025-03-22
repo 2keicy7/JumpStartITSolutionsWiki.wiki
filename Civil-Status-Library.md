@@ -7,30 +7,30 @@ Reference Table -> Civil Status Library
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_1.png)
 
 ## Add New Civil Status
-- Click New button
+- Click **New (F3)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_2.png)
 
 - Input your desired civil status.
-- Click Save when you're done.
+- Click **Save (F3)** when you're done.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_3.png)
 
 ## Edit a Civil Status
 - Select a civil status you want to edit.
-- Click Details button.
+- Click **Details (F1)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_4.png)
 
-- Click Edit button.
+- Click **Edit (F2)** button.
 - Edit the status.
-- Click Save.
+- Click **Save (F3)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_5.png)
 
 ## Delete a Civil Status
 - Select a civil status you want to delete.
-- Click Delete button.
+- Click **Delete (F4)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Civil%20Status%20Library/Screenshot_6.png)
 
