@@ -11,7 +11,7 @@ This page provides solutions for common issues encountered while using the syste
 - The firewall is blocking communication between the server and the client.
 
 **Solutions:**
-- Enable [**MSDTC**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Enable-MSDTC) on both the **Server** and **Client.**
+- [**Enable MSDTC**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Enable-MSDTC) on both the **Server** and **Client.**
 - Check the firewall settings and allow necessary ports.
 - Restart the computer and try again.
 
