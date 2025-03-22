@@ -58,6 +58,13 @@ Transactions -> Purchases
 >[!IMPORTANT]
 Ensure that the total **Debit** and **Credit** amounts match the total amount purchased.
 
+>[!NOTE]
+>If you encounter an issue where you can't **save**, it may be due to **MSDTC** not being enabled or a **firewall blocking** the connection between the **Server** and **Client.**
+>
+> Refer to [this troubleshooting guide](#) for possible solutions.
+>
+> ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Troubleshooting%20guide/MSDTC.png)
+
 ### ✏️ Editing an Existing Purchases Entry
 - Select a transaction from the **Transaction List.**
 - Click **Edit (F3)** to modify the receipt details.
