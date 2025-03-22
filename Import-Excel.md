@@ -1,0 +1,66 @@
+# Import Excel
+The **Import Excel** feature allows users to directly import data from an Excel file into the Accounting System, making data entry faster and more convenient. Instead of manually encoding entries one by one, users can format their file and upload it, making the process faster and more efficient, especially when handling large amounts of data.
+
+## 📜 Step-by-Step Guide
+### ✔ Prepare and Format the Excel File
+- Ensure there are no **extra formatting, merged cells, or special styles** in the columns and rows.
+- Select at least **20 columns or more** if needed, then **delete** the selected columns.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/01.%20Clear%20columns.png)
+
+- Select at least **20 rows or more** if needed, then **delete** the selected rows.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/02.%20Clear%20rows.png)
+
+- Select the range of cells that include the amounts, even if some are empty.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/03.%20Highlight%20Cells%20to%20format.png)
+
+- Format the cells.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/04.%20Format%20Cells.png)
+
+- Select **Number** in the Category.
+- Set to **2 Decimal Places.**
+- **Uncheck** the **"Use 1000 Separator (,)"** option to avoid formatting issues.
+- Click **OK.**
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/05.%20Format%20to%20Number.png)
+
+- Click **Find & Select.**
+- Click **Go To Special.**
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/06.%20Go%20To%20Special.png)
+
+- Select 🔘 **Blanks.**
+- Click **OK.**
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/07.%20Select%20Blanks.png)
+
+- This will highlight the blanks only in the range.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/08.%20Blanks%20selected.png)
+
+- Press **0** (zero).
+- Press **Ctrl + Enter** key to fill all the blanks with 0 (zero).
+- **Save** the file.
+
+>[!TIP]
+>### Ctrl + Enter
+>Hold down **Ctrl** key, then press **Enter** to fill all selected blank cells with 0.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/09.%20Fill%20Blanks%20with%20zero.png)
+
+- Open the desired form in the Accounting System, such as Acknowledgement Receipt, Cash/Check Voucher, or Journal Voucher.
+- In this example, we will upload data into the Acknowledgement Receipt form.
+- Click **Import Excel button.**
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/10.%20Click%20Import%20Excel.png)
+
+- Click **Browse** button.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/11.%20Import%20Excel%20form.png)
+
+- Locate the excel file.
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/12.%20Locate%20the%20excel%20file.png)
