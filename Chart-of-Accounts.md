@@ -1,12 +1,12 @@
-# Chart of Accounts
+# 📃 Chart of Accounts
 The Chart of Accounts form provides a comprehensive list of all financial accounts used by an organization. It allows users to view, manage, and organize accounts by category, such as assets, liabilities, equity, revenues, and expenses. Each account entry includes details such as account number, account name, and account type, ensuring accurate tracking and reporting of financial transactions.
 
-## How to access the form
+## 🧭 How to access the form
 Reference Table -> Chart of Accounts
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_002.png)
 
-## Add New Account Title
+## ➕ Add New Account Title
 - Click **New (F3)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_003.png)
@@ -23,7 +23,7 @@ Reference Table -> Chart of Accounts
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_004.png)
 
-## Edit an Account Title
+## ✏ Edit an Account Title
 - Select an account title you want to edit.
 - Click **Details (F1)** button.
 
@@ -35,13 +35,13 @@ Reference Table -> Chart of Accounts
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_006.png)
 
-## Delete an Account Title
+## ⛔ Delete an Account Title
 - Select an account title you want to delete.
 - Click **Delete (F4)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_007.png)
 
-## Search an Account Title
+## 🔎 Search an Account Title
 - Search Field - type an account title you want to search.
 - Sort (Values : Code or Name)
   - Code - This will show the chart of accounts organized by their account codes.
