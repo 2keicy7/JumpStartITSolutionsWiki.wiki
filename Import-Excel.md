@@ -12,7 +12,7 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/02.%20Clear%20rows.png)
 
-### ✔ Cell Formatting.
+### ✔ Cell Formatting
 - Select the range of cells that include the amounts, even if some are empty.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/03.%20Highlight%20Cells%20to%20format.png)
