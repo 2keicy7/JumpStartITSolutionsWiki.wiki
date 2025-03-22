@@ -7,7 +7,7 @@ Reference Table -> Chart of Accounts
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_002.png)
 
 ## Add New Account Title
-- Click **New (F3)** button
+- Click **New (F3)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_003.png)
 
@@ -31,7 +31,7 @@ Reference Table -> Chart of Accounts
 
 - Click Edit button.
 - Edit any details you want to change.
-- Click **Save (F3).**
+- Click **Save (F3)** button.
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Chart%20of%20Accounts/Screenshot_006.png)
 
