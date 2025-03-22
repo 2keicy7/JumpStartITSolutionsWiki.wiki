@@ -108,7 +108,12 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 
 - **Issue :** This occurs when the number of formatted columns does not match the number of account titles selected in the **Upload Options** form.
 - **Solution :** Ensure that the number of columns with amounts in your Excel file corresponds exactly to the number of account titles chosen in the Upload Options. Adjust the selection and try again.
-- Review [**Formatting Guidelines for Excel Import,**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-formatting-guidelines-for-excel-import)[**Prepare and Format Excel File**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel/_edit#-prepare-and-format-the-excel-file), [**Cell Formatting,**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-cell-formatting) [**Fill Blanks with Zero,**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-fill-blanks-with-zero) and [**Match Account Titles.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-match-account-titles)
+- Review 
+  - [**Formatting Guidelines for Excel Import**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-formatting-guidelines-for-excel-import)
+  - [**Prepare and Format Excel File**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel/_edit#-prepare-and-format-the-excel-file)
+  - [**Cell Formatting**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-cell-formatting)
+  - [**Fill Blanks with Zero**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-fill-blanks-with-zero)
+  - [**Match Account Titles.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-match-account-titles)
 
 ### 📃 Importing names that does not exist
 
