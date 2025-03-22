@@ -83,7 +83,19 @@ The **Import Excel** feature allows users to directly import data from an Excel 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/15.%20Hooray%20your%20entry%20is%20a%20success.png)
 
 ## ⚠ Common Issues
-### 1️⃣ Column Mapping does not match
+### 🗺 Column Mapping does not match
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/16.%20Column%20mapping%20does%20not%20match..png)
+
 - **Issue :** This occurs when the number of formatted columns does not match the number of account titles selected in the **Upload Options** form.
-- **Solution :** Ensure that the number of selected columns in your Excel file corresponds exactly to the number of account titles chosen in the Upload Options. Adjust the selection and try again.
+- **Solution :** Ensure that the number of columns with amounts in your Excel file corresponds exactly to the number of account titles chosen in the Upload Options. Adjust the selection and try again.
 - Review [**Prepare and Format Excel File**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel/_edit#-prepare-and-format-the-excel-file), [**Cell Formatting,**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-cell-formatting) [**Fill Blanks with Zero,**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-fill-blanks-with-zero) and [**Match Account Titles.**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Import-Excel#-match-account-titles)
+
+### 📃 Importing names that does not exist
+
+![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Accounting%20System/Upload%20from%20Excel/17.%20Missing%20names.png)
+
+- **Issue :** When uploading an Excel file, a form appears listing names that are not found in the database.
+- **Solutions :**
+  - Verify that the IDs or Account Numbers in the Excel file are correct and match existing records.
+  - If the IDs or Account Numbers are correct but missing from the system, add them manually in [**Customer Library**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Customer-Library) before re-uploading the file.
