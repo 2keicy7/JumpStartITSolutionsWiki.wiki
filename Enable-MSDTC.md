@@ -66,7 +66,7 @@
 
 ![](https://github.com/2keicy7/JumpStartITSolutionsWiki/blob/main/Troubleshooting%20guide/MSDTC/10.%20Start%20DTC.png)
 
-- Restart the **computer.**
+- 💻 Restart the **computer.**
 
 ## Next Step
 * 📖 Read more about the [**Accounting System**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Accounting-System-User-Guide)
