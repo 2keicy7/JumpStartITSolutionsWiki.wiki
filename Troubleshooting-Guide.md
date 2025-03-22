@@ -14,3 +14,8 @@ This page provides solutions for common issues encountered while using the syste
 - Enable MSDTC on both the Server and Client.
 - Check the firewall settings and allow necessary ports.
 - Restart the computer and try again.
+
+## Next Step
+* 📖 Read more about the [**Accounting System**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Accounting-System-User-Guide)
+* 📖 Read more about the [**POS System**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/Point-of-Sale-System-User-Guide)
+* 📖 Read more about the [**POS Client**](https://github.com/2keicy7/JumpStartITSolutionsWiki/wiki/POS-Client)
