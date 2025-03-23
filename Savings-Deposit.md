@@ -14,7 +14,7 @@ Transactions -> Savings Deposit
 ### 📝 Creating a New Savings Deposit
 - Click **New (F2)** to start a new savings deposit.
 - Select the **Date** of the transaction.
-- Enter the **Passbook No.** of the depositor or Search their name in the depositor field.
+- Enter the **Passbook No.** of the depositor or Search their name by clicking the **Select (F7)** button.
 - Enter the **Representative's name** if the depositor is not the owner of the account.
 - Enter the denomination.
 - Click **Save (F5)** to apply the changes.
