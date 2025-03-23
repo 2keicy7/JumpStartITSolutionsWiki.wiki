@@ -14,7 +14,7 @@ Transactions -> Savings Withdrawal
 ### 📝 Creating a New Savings Withdrawal
 - Click **New (F2)** to start a new savings withdrawal.
 - Select the **Date** of the transaction.
-- Enter the **Passbook No.** of the account holder or Search their name in the account holder field.
+- Enter the **Passbook No.** of the account holder or Search their name by clicking the **Select (F7)** button.
 - Enter the **Representative's name** if the account owner is not the one withdrawing the funds.
 - Enter the denomination.
 - Click **Save (F5)** to apply the changes.
