@@ -1,5 +1,5 @@
 # Import Excel
-The **Import Excel** feature allows users to directly import data from an Excel file into the Accounting System, making data entry faster and more convenient. Instead of manually encoding entries one by one, users can format their file and upload it, making the process faster and more efficient, especially when handling large amounts of data.
+The **Import Excel** feature allows users to directly import data from an Excel file into the Accounting System, making data entry faster and more convenient. Instead of manually encoding entries one by one, users can format their file and upload it.
 
 ## 📌 Formatting Guidelines for Excel Import
 ### 1️⃣ ID Number/Account Number and Name are Mandatory
